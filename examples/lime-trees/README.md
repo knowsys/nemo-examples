@@ -1,18 +1,15 @@
 # Find old trees in Dresden
 
-This example finds particularly old trees in a CSV-based dataset of
-all municipal trees in the city of Dresden.
-
-Wikidata is used to find specific species and varieties of trees
-(such as different kinds of lime/linden tree). Parameters are used
-to set what kinds of tree we are looking for, and how old it should be.
+The city of Dresden publishes data on its trees: species, age and
+height. This example finds the old trees of one kind, such as lime
+(linden) trees, and looks up all species and varieties of that kind
+in Wikidata. Parameters set the kind of tree and how old a tree must
+be; change them to look for other trees.
 
 The example shows:
-- how to load (typed) data from (compressed) CSV files,
+- how to read a CSV file with a format for each column,
 - how to fetch data from a SPARQL query service,
-- how to perform a recursive reachability query,
-- how to use parameters to customise a Nemo query, 
-- how to use datatype built-ins.
-
-The program can be modified to use a different species or genus of plant, and by
-changing the required age.
+- how a rule can follow a chain of facts step by step, here from a
+  genus down to all its species and varieties,
+- how to use parameters to adapt a program,
+- how to take apart a text with a language tag (STR and LANG).

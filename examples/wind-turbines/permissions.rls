@@ -22,15 +22,15 @@ CIRC_EARTH(40075000.0).
 %% Imports
 
 %%% Import the list of endangered species
-@import endangered :- csv { resource = "data/endangered.csv", format=(string,) } .
+@import endangered from csv { resource: "data/endangered.csv", format: (string,) } .
 
 %%% Load a QGIS (https://www.qgis.org/de/site/) export containing all marked location of a German town.
 %%%
 %%% We only store the longitude and latitude,
 %%% as well as the "tag" column for distiguishing residential buildings.
-@import locations :- csv { 
-    resource = "data/locations.csv", 
-    format = (double, double, skip, skip, skip, skip, skip, skip, skip, skip, skip, skip, string)
+@import locations from csv { 
+    resource: "data/locations.csv", 
+    format: (double, double, skip, skip, skip, skip, skip, skip, skip, skip, skip, skip, string)
 }.
 
 %% Define planned wind turbines
@@ -101,6 +101,6 @@ closest_house(?project, #min(?distance)) :- distance(?project, ?distance).
 
 %%% Export the name of all approved and rejected project
 %%% and the distance of the closest house for each project.
-@export project_approved :- csv {}.
-@export project_reject :- csv {}.
-@export closest_house :- csv {}.
+@export project_approved to csv {}.
+@export project_reject to csv {}.
+@export closest_house to csv {}.

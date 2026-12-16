@@ -9,7 +9,7 @@ There are two rules files:
 - `owl-rdf-preprocessing.rls`: Preprocessing only, producing seven CSV files with preprocesed ontology axioms as ouput.
   These output files can be used by the [Datalog program for EL reasoning on preprocessed CSVs](https://github.com/knowsys/nemo-examples/tree/main/examples/owl-el/from-preprocessed-csv).
 
-The files can be used on other OWL EL ontologies by changing the `@source` declaration in the files.
+The files can be used on other OWL EL ontologies by changing the `@import` directive in the files.
 However, this proof of concept is not meant to be a production-ready OWL tool, and it only supports selected features
 (arguably those that are most important for OWL EL) and may produce incorrect results on ontologies that use other
 language features.

@@ -26,7 +26,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix genid: <https://rulewerk.semantic-web.org/.well-known/genid/> .
 
-@import TRIPLE :- rdf { resource = "galen-el.nt.gz" } .
+@import TRIPLE from rdf { resource: "galen-el.nt.gz" } .
 
 
 %% Mark classes
@@ -174,4 +174,4 @@ inf:subClassOf(?E, "<http://www.w3.org/2002/07/owl#Nothing>") :-
 mainSubClassOf(?A,?B) :-
 	inf:subClassOf(?A,?B), nf:isMainClass(?A), nf:isMainClass(?B) .
 
-@export mainSubClassOf :- csv{compression="gzip"} .
+@export mainSubClassOf to csv{compression: "gzip"} .

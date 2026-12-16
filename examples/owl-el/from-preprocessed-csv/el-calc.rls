@@ -13,25 +13,25 @@
 %% This file assumes a normalized owl ontology to be present
 
 %%% nf:isMainClass(?C): ?C is an "interesting" class (not just an auxiliary class expression)
-@import nf:isMainClass :- csv { resource = "data/isMainClass.csv.gz" } .
+@import nf:isMainClass from csv { resource: "data/isMainClass.csv.gz" } .
 
 %%% nf:isSubClass(?C): ?C occurs in a subclass position (i.e., negatively) 
-@import nf:isSubClass :- csv { resource = "data/isSubClass.csv.gz" } .
+@import nf:isSubClass from csv { resource: "data/isSubClass.csv.gz" } .
 
 %%% nf:conj(?C, ?D1, ?D1): ?C is the conjunction of ?D1 and ?D2
-@import nf:conj :- csv { resource = "data/conj.csv.gz" } .
+@import nf:conj from csv { resource: "data/conj.csv.gz" } .
 
 %%% nf:exists(?E, ?R, ?C): Every ?E has an ?R-relation to a ?C
-@import nf:exists :- csv { resource = "data/exists.csv.gz" } .
+@import nf:exists from csv { resource: "data/exists.csv.gz" } .
 
 %%% nf:subClassOf(?C, ?D): Every member of ?C is a member of ?D
-@import nf:subClassOf :- csv { resource = "data/subClassOf.csv.gz" } .
+@import nf:subClassOf from csv { resource: "data/subClassOf.csv.gz" } .
 
 %%% nf:subPropChain(?S1, ?S2, ?S): Roles ?S1 composed with ?S2 are a subproperty of the role ?S 
-@import nf:subPropChain :- csv { resource = "data/subPropChain.csv.gz" } .
+@import nf:subPropChain from csv { resource: "data/subPropChain.csv.gz" } .
 
 %%% nf:subProp(?R, ?S): Role ?R is a subproperty of the role ?S
-@import nf:subProp :- csv { resource = "data/subProp.csv.gz" } .
+@import nf:subProp from csv { resource: "data/subProp.csv.gz" } .
 
 
 %% Inference rules

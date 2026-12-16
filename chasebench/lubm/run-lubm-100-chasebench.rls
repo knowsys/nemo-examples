@@ -1,35 +1,35 @@
 %% Imports
 
-@import src_advisor :- csv { resource = "data/100/src_advisor.csv.gz" } .
-@import src_AssistantProfessor :- csv { resource = "data/100/src_AssistantProfessor.csv.gz" } .
-@import src_AssociateProfessor :- csv { resource = "data/100/src_AssociateProfessor.csv.gz" } .
-@import src_Course :- csv { resource = "data/100/src_Course.csv.gz" } .
-@import src_Department :- csv { resource = "data/100/src_Department.csv.gz" } .
-@import src_doctoralDegreeFrom :- csv { resource = "data/100/src_doctoralDegreeFrom.csv.gz" } .
-@import src_emailAddress :- csv { resource = "data/100/src_emailAddress.csv.gz" } .
-@import src_FullProfessor :- csv { resource = "data/100/src_FullProfessor.csv.gz" } .
-@import src_GraduateCourse :- csv { resource = "data/100/src_GraduateCourse.csv.gz" } .
-@import src_GraduateStudent :- csv { resource = "data/100/src_GraduateStudent.csv.gz" } .
-@import src_headOf :- csv { resource = "data/100/src_headOf.csv.gz" } .
-@import src_Lecturer :- csv { resource = "data/100/src_Lecturer.csv.gz" } .
-@import src_mastersDegreeFrom :- csv { resource = "data/100/src_mastersDegreeFrom.csv.gz" } .
-@import src_memberOf :- csv { resource = "data/100/src_memberOf.csv.gz" } .
-@import src_name :- csv { resource = "data/100/src_name.csv.gz" } .
-@import src_Publication :- csv { resource = "data/100/src_Publication.csv.gz" } .
-@import src_publicationAuthor :- csv { resource = "data/100/src_publicationAuthor.csv.gz" } .
-@import src_ResearchAssistant :- csv { resource = "data/100/src_ResearchAssistant.csv.gz" } .
-@import src_ResearchGroup :- csv { resource = "data/100/src_ResearchGroup.csv.gz" } .
-@import src_researchInterest :- csv { resource = "data/100/src_researchInterest.csv.gz" } .
-@import src_subOrganizationOf :- csv { resource = "data/100/src_subOrganizationOf.csv.gz" } .
-@import src_takesCourse :- csv { resource = "data/100/src_takesCourse.csv.gz" } .
-@import src_teacherOf :- csv { resource = "data/100/src_teacherOf.csv.gz" } .
-@import src_TeachingAssistant :- csv { resource = "data/100/src_TeachingAssistant.csv.gz" } .
-@import src_teachingAssistantOf :- csv { resource = "data/100/src_teachingAssistantOf.csv.gz" } .
-@import src_telephone :- csv { resource = "data/100/src_telephone.csv.gz" } .
-@import src_undergraduateDegreeFrom :- csv { resource = "data/100/src_undergraduateDegreeFrom.csv.gz" } .
-@import src_UndergraduateStudent :- csv { resource = "data/100/src_UndergraduateStudent.csv.gz" } .
-@import src_University :- csv { resource = "data/100/src_University.csv.gz" } .
-@import src_worksFor :- csv { resource = "data/100/src_worksFor.csv.gz" } .
+@import src_advisor from csv { resource: "data/100/src_advisor.csv.gz" } .
+@import src_AssistantProfessor from csv { resource: "data/100/src_AssistantProfessor.csv.gz" } .
+@import src_AssociateProfessor from csv { resource: "data/100/src_AssociateProfessor.csv.gz" } .
+@import src_Course from csv { resource: "data/100/src_Course.csv.gz" } .
+@import src_Department from csv { resource: "data/100/src_Department.csv.gz" } .
+@import src_doctoralDegreeFrom from csv { resource: "data/100/src_doctoralDegreeFrom.csv.gz" } .
+@import src_emailAddress from csv { resource: "data/100/src_emailAddress.csv.gz" } .
+@import src_FullProfessor from csv { resource: "data/100/src_FullProfessor.csv.gz" } .
+@import src_GraduateCourse from csv { resource: "data/100/src_GraduateCourse.csv.gz" } .
+@import src_GraduateStudent from csv { resource: "data/100/src_GraduateStudent.csv.gz" } .
+@import src_headOf from csv { resource: "data/100/src_headOf.csv.gz" } .
+@import src_Lecturer from csv { resource: "data/100/src_Lecturer.csv.gz" } .
+@import src_mastersDegreeFrom from csv { resource: "data/100/src_mastersDegreeFrom.csv.gz" } .
+@import src_memberOf from csv { resource: "data/100/src_memberOf.csv.gz" } .
+@import src_name from csv { resource: "data/100/src_name.csv.gz" } .
+@import src_Publication from csv { resource: "data/100/src_Publication.csv.gz" } .
+@import src_publicationAuthor from csv { resource: "data/100/src_publicationAuthor.csv.gz" } .
+@import src_ResearchAssistant from csv { resource: "data/100/src_ResearchAssistant.csv.gz" } .
+@import src_ResearchGroup from csv { resource: "data/100/src_ResearchGroup.csv.gz" } .
+@import src_researchInterest from csv { resource: "data/100/src_researchInterest.csv.gz" } .
+@import src_subOrganizationOf from csv { resource: "data/100/src_subOrganizationOf.csv.gz" } .
+@import src_takesCourse from csv { resource: "data/100/src_takesCourse.csv.gz" } .
+@import src_teacherOf from csv { resource: "data/100/src_teacherOf.csv.gz" } .
+@import src_TeachingAssistant from csv { resource: "data/100/src_TeachingAssistant.csv.gz" } .
+@import src_teachingAssistantOf from csv { resource: "data/100/src_teachingAssistantOf.csv.gz" } .
+@import src_telephone from csv { resource: "data/100/src_telephone.csv.gz" } .
+@import src_undergraduateDegreeFrom from csv { resource: "data/100/src_undergraduateDegreeFrom.csv.gz" } .
+@import src_UndergraduateStudent from csv { resource: "data/100/src_UndergraduateStudent.csv.gz" } .
+@import src_University from csv { resource: "data/100/src_University.csv.gz" } .
+@import src_worksFor from csv { resource: "data/100/src_worksFor.csv.gz" } .
 
 
 %% st-tgds

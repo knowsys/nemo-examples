@@ -1,7 +1,7 @@
 @prefix wdt: <http://www.wikidata.org/prop/direct/>.
 @prefix wikibase: <http://wikiba.se/ontology#>.
 
-%@import wikidata :- ntriples{resource="wikidata.nt.gz"}.
+%@import wikidata from ntriples{resource: "wikidata.nt.gz"}.
 wikidata("entityA", wdt:P1696, "entityB").
 wikidata("entityA", wikibase:directClaim, "a").
 wikidata("entityB", wikibase:directClaim, "b").
@@ -20,7 +20,7 @@ objCountPerPredAndSource(?p,?s,#count(?o)) :-
 totalSubjCountPerPred(?p,#count(?s)) :- 
     objCountPerPredAndSource(?p,?s,_).
 
-avgObjCountPerPredicate(?p,DOUBLE(#sum(?count,?s)) / ?totalSubj) :- 
+avgObjCountPerPredicate(?p,DOUBLE(#sum(?count per ?s)) / ?totalSubj) :- 
     objCountPerPredAndSource(?p,?s,?count), 
     totalSubjCountPerPred(?p,?totalSubj).
 

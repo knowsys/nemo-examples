@@ -1,223 +1,223 @@
 %% Imports
 
-@import act_vnm_8_nl0_ce0 :- csv { resource = "data/act_vnm_8_nl0_ce0.csv.gz" } .
-@import air_ad_39_nl0_ce0 :- csv { resource = "data/air_ad_39_nl0_ce0.csv.gz" } .
-@import amount_vnm_4_nl0_ce0 :- csv { resource = "data/amount_vnm_4_nl0_ce0.csv.gz" } .
-@import apparatus_vnm_47_nl0_ce0 :- csv { resource = "data/apparatus_vnm_47_nl0_ce0.csv.gz" } .
-@import attack_vi_51_nl0_ce0 :- csv { resource = "data/attack_vi_51_nl0_ce0.csv.gz" } .
-@import automatic_ad_29_nl0_ce0 :- csv { resource = "data/automatic_ad_29_nl0_ce0.csv.gz" } .
-@import automatic_vnm_22_nl0_ce0 :- csv { resource = "data/automatic_vnm_22_nl0_ce0.csv.gz" } .
-@import avoid_vh_18_nl0_ce0 :- csv { resource = "data/avoid_vh_18_nl0_ce0.csv.gz" } .
-@import avoid_vi_32_nl0_ce0 :- csv { resource = "data/avoid_vi_32_nl0_ce0.csv.gz" } .
-@import back_ad_62_nl0_ce0 :- csv { resource = "data/back_ad_62_nl0_ce0.csv.gz" } .
-@import bag_vh_38_nl0_ce0 :- csv { resource = "data/bag_vh_38_nl0_ce0.csv.gz" } .
-@import base_vh_64_nl0_ce0 :- csv { resource = "data/base_vh_64_nl0_ce0.csv.gz" } .
-@import bath_ad_14_nl0_ce0 :- csv { resource = "data/bath_ad_14_nl0_ce0.csv.gz" } .
-@import become_ad_32_nl0_ce0 :- csv { resource = "data/become_ad_32_nl0_ce0.csv.gz" } .
-@import become_vh_45_nl0_ce0 :- csv { resource = "data/become_vh_45_nl0_ce0.csv.gz" } .
-@import bed_ad_53_nl0_ce0 :- csv { resource = "data/bed_ad_53_nl0_ce0.csv.gz" } .
-@import behavior_vi_59_nl0_ce0 :- csv { resource = "data/behavior_vi_59_nl0_ce0.csv.gz" } .
-@import belong_vnm_18_nl0_ce0 :- csv { resource = "data/belong_vnm_18_nl0_ce0.csv.gz" } .
-@import birth_vi_15_nl0_ce0 :- csv { resource = "data/birth_vi_15_nl0_ce0.csv.gz" } .
-@import book_vh_42_nl0_ce0 :- csv { resource = "data/book_vh_42_nl0_ce0.csv.gz" } .
-@import branch_vi_11_nl0_ce0 :- csv { resource = "data/branch_vi_11_nl0_ce0.csv.gz" } .
-@import brick_vi_62_nl0_ce0 :- csv { resource = "data/brick_vi_62_nl0_ce0.csv.gz" } .
-@import bright_vi_12_nl0_ce0 :- csv { resource = "data/bright_vi_12_nl0_ce0.csv.gz" } .
-@import bucket_vh_8_nl0_ce0 :- csv { resource = "data/bucket_vh_8_nl0_ce0.csv.gz" } .
-@import building_vh_33_nl0_ce0 :- csv { resource = "data/building_vh_33_nl0_ce0.csv.gz" } .
-@import buy_vh_62_nl0_ce0 :- csv { resource = "data/buy_vh_62_nl0_ce0.csv.gz" } .
-@import buy_vnm_20_nl0_ce0 :- csv { resource = "data/buy_vnm_20_nl0_ce0.csv.gz" } .
-@import cause_ad_31_nl0_ce0 :- csv { resource = "data/cause_ad_31_nl0_ce0.csv.gz" } .
-@import certain_vnm_3_nl0_ce0 :- csv { resource = "data/certain_vnm_3_nl0_ce0.csv.gz" } .
-@import check_vi_49_nl0_ce0 :- csv { resource = "data/check_vi_49_nl0_ce0.csv.gz" } .
-@import chemical_ad_20_nl0_ce0 :- csv { resource = "data/chemical_ad_20_nl0_ce0.csv.gz" } .
-@import chess_ad_52_nl0_ce0 :- csv { resource = "data/chess_ad_52_nl0_ce0.csv.gz" } .
-@import chief_vnm_17_nl0_ce0 :- csv { resource = "data/chief_vnm_17_nl0_ce0.csv.gz" } .
-@import chief_vnm_30_nl0_ce0 :- csv { resource = "data/chief_vnm_30_nl0_ce0.csv.gz" } .
-@import chin_vnm_13_nl0_ce0 :- csv { resource = "data/chin_vnm_13_nl0_ce0.csv.gz" } .
-@import circle_vnm_51_nl0_ce0 :- csv { resource = "data/circle_vnm_51_nl0_ce0.csv.gz" } .
-@import clear_vi_64_nl0_ce0 :- csv { resource = "data/clear_vi_64_nl0_ce0.csv.gz" } .
-@import collect_vh_19_nl0_ce0 :- csv { resource = "data/collect_vh_19_nl0_ce0.csv.gz" } .
-@import comb_vi_52_nl0_ce0 :- csv { resource = "data/comb_vi_52_nl0_ce0.csv.gz" } .
-@import committee_vnm_15_nl0_ce0 :- csv { resource = "data/committee_vnm_15_nl0_ce0.csv.gz" } .
-@import complain_vh_5_nl0_ce0 :- csv { resource = "data/complain_vh_5_nl0_ce0.csv.gz" } .
-@import condition_ad_35_nl0_ce0 :- csv { resource = "data/condition_ad_35_nl0_ce0.csv.gz" } .
-@import contact_vh_58_nl0_ce0 :- csv { resource = "data/contact_vh_58_nl0_ce0.csv.gz" } .
-@import control_ad_11_nl0_ce0 :- csv { resource = "data/control_ad_11_nl0_ce0.csv.gz" } .
-@import control_vh_39_nl0_ce0 :- csv { resource = "data/control_vh_39_nl0_ce0.csv.gz" } .
-@import copy_vnm_23_nl0_ce0 :- csv { resource = "data/copy_vnm_23_nl0_ce0.csv.gz" } .
-@import cover_vi_17_nl0_ce0 :- csv { resource = "data/cover_vi_17_nl0_ce0.csv.gz" } .
-@import cruel_ad_54_nl0_ce0 :- csv { resource = "data/cruel_ad_54_nl0_ce0.csv.gz" } .
-@import curve_vi_58_nl0_ce0 :- csv { resource = "data/curve_vi_58_nl0_ce0.csv.gz" } .
-@import cut_vi_25_nl0_ce0 :- csv { resource = "data/cut_vi_25_nl0_ce0.csv.gz" } .
-@import damage_vi_61_nl0_ce0 :- csv { resource = "data/damage_vi_61_nl0_ce0.csv.gz" } .
-@import danger_vi_53_nl0_ce0 :- csv { resource = "data/danger_vi_53_nl0_ce0.csv.gz" } .
-@import degree_vh_32_nl0_ce0 :- csv { resource = "data/degree_vh_32_nl0_ce0.csv.gz" } .
-@import delicate_ad_6_nl0_ce0 :- csv { resource = "data/delicate_ad_6_nl0_ce0.csv.gz" } .
-@import detail_vh_48_nl0_ce0 :- csv { resource = "data/detail_vh_48_nl0_ce0.csv.gz" } .
-@import disgust_ad_8_nl0_ce0 :- csv { resource = "data/disgust_ad_8_nl0_ce0.csv.gz" } .
-@import division_vh_2_nl0_ce0 :- csv { resource = "data/division_vh_2_nl0_ce0.csv.gz" } .
-@import do_vnm_58_nl0_ce0 :- csv { resource = "data/do_vnm_58_nl0_ce0.csv.gz" } .
-@import dress_ad_55_nl0_ce0 :- csv { resource = "data/dress_ad_55_nl0_ce0.csv.gz" } .
-@import drink_vh_10_nl0_ce0 :- csv { resource = "data/drink_vh_10_nl0_ce0.csv.gz" } .
-@import drive_vh_37_nl0_ce0 :- csv { resource = "data/drive_vh_37_nl0_ce0.csv.gz" } .
-@import early_vi_56_nl0_ce0 :- csv { resource = "data/early_vi_56_nl0_ce0.csv.gz" } .
-@import eat_vnm_63_nl0_ce0 :- csv { resource = "data/eat_vnm_63_nl0_ce0.csv.gz" } .
-@import effect_vnm_34_nl0_ce0 :- csv { resource = "data/effect_vnm_34_nl0_ce0.csv.gz" } .
-@import enable_ad_9_nl0_ce0 :- csv { resource = "data/enable_ad_9_nl0_ce0.csv.gz" } .
-@import error_vnm_43_nl0_ce0 :- csv { resource = "data/error_vnm_43_nl0_ce0.csv.gz" } .
-@import examine_ad_26_nl0_ce0 :- csv { resource = "data/examine_ad_26_nl0_ce0.csv.gz" } .
-@import expect_vnm_21_nl0_ce0 :- csv { resource = "data/expect_vnm_21_nl0_ce0.csv.gz" } .
-@import feather_vi_21_nl0_ce0 :- csv { resource = "data/feather_vi_21_nl0_ce0.csv.gz" } .
-@import fill_vh_46_nl0_ce0 :- csv { resource = "data/fill_vh_46_nl0_ce0.csv.gz" } .
-@import flower_vi_30_nl0_ce0 :- csv { resource = "data/flower_vi_30_nl0_ce0.csv.gz" } .
-@import fold_vnm_53_nl0_ce0 :- csv { resource = "data/fold_vnm_53_nl0_ce0.csv.gz" } .
-@import force_vnm_19_nl0_ce0 :- csv { resource = "data/force_vnm_19_nl0_ce0.csv.gz" } .
-@import forgive_vi_24_nl0_ce0 :- csv { resource = "data/forgive_vi_24_nl0_ce0.csv.gz" } .
-@import friend_ad_22_nl0_ce0 :- csv { resource = "data/friend_ad_22_nl0_ce0.csv.gz" } .
-@import fruit_vi_28_nl0_ce0 :- csv { resource = "data/fruit_vi_28_nl0_ce0.csv.gz" } .
-@import gain_ad_46_nl0_ce0 :- csv { resource = "data/gain_ad_46_nl0_ce0.csv.gz" } .
-@import garden_vi_3_nl0_ce0 :- csv { resource = "data/garden_vi_3_nl0_ce0.csv.gz" } .
-@import glove_vi_63_nl0_ce0 :- csv { resource = "data/glove_vi_63_nl0_ce0.csv.gz" } .
-@import government_vh_9_nl0_ce0 :- csv { resource = "data/government_vh_9_nl0_ce0.csv.gz" } .
-@import green_ad_27_nl0_ce0 :- csv { resource = "data/green_ad_27_nl0_ce0.csv.gz" } .
-@import guide_vh_27_nl0_ce0 :- csv { resource = "data/guide_vh_27_nl0_ce0.csv.gz" } .
-@import hanging_vi_16_nl0_ce0 :- csv { resource = "data/hanging_vi_16_nl0_ce0.csv.gz" } .
-@import harbor_vi_8_nl0_ce0 :- csv { resource = "data/harbor_vi_8_nl0_ce0.csv.gz" } .
-@import hard_vnm_36_nl0_ce0 :- csv { resource = "data/hard_vnm_36_nl0_ce0.csv.gz" } .
-@import hat_vnm_12_nl0_ce0 :- csv { resource = "data/hat_vnm_12_nl0_ce0.csv.gz" } .
-@import head_vnm_28_nl0_ce0 :- csv { resource = "data/head_vnm_28_nl0_ce0.csv.gz" } .
-@import hide_vh_20_nl0_ce0 :- csv { resource = "data/hide_vh_20_nl0_ce0.csv.gz" } .
-@import ice_vi_13_nl0_ce0 :- csv { resource = "data/ice_vi_13_nl0_ce0.csv.gz" } .
-@import imagine_ad_23_nl0_ce0 :- csv { resource = "data/imagine_ad_23_nl0_ce0.csv.gz" } .
-@import important_vh_7_nl0_ce0 :- csv { resource = "data/important_vh_7_nl0_ce0.csv.gz" } .
-@import impulse_ad_10_nl0_ce0 :- csv { resource = "data/impulse_ad_10_nl0_ce0.csv.gz" } .
-@import insurance_vi_14_nl0_ce0 :- csv { resource = "data/insurance_vi_14_nl0_ce0.csv.gz" } .
-@import insurance_vi_50_nl0_ce0 :- csv { resource = "data/insurance_vi_50_nl0_ce0.csv.gz" } .
-@import join_vh_41_nl0_ce0 :- csv { resource = "data/join_vh_41_nl0_ce0.csv.gz" } .
-@import keep_vnm_10_nl0_ce0 :- csv { resource = "data/keep_vnm_10_nl0_ce0.csv.gz" } .
-@import last_vi_4_nl0_ce0 :- csv { resource = "data/last_vi_4_nl0_ce0.csv.gz" } .
-@import last_vnm_26_nl0_ce0 :- csv { resource = "data/last_vnm_26_nl0_ce0.csv.gz" } .
-@import last_vnm_35_nl0_ce0 :- csv { resource = "data/last_vnm_35_nl0_ce0.csv.gz" } .
-@import laugh_ad_13_nl0_ce0 :- csv { resource = "data/laugh_ad_13_nl0_ce0.csv.gz" } .
-@import laugh_vh_25_nl0_ce0 :- csv { resource = "data/laugh_vh_25_nl0_ce0.csv.gz" } .
-@import learning_ad_36_nl0_ce0 :- csv { resource = "data/learning_ad_36_nl0_ce0.csv.gz" } .
-@import leather_vh_52_nl0_ce0 :- csv { resource = "data/leather_vh_52_nl0_ce0.csv.gz" } .
-@import library_ad_3_nl0_ce0 :- csv { resource = "data/library_ad_3_nl0_ce0.csv.gz" } .
-@import limit_vnm_60_nl0_ce0 :- csv { resource = "data/limit_vnm_60_nl0_ce0.csv.gz" } .
-@import line_vi_10_nl0_ce0 :- csv { resource = "data/line_vi_10_nl0_ce0.csv.gz" } .
-@import look_vh_63_nl0_ce0 :- csv { resource = "data/look_vh_63_nl0_ce0.csv.gz" } .
-@import loose_vnm_32_nl0_ce0 :- csv { resource = "data/loose_vnm_32_nl0_ce0.csv.gz" } .
-@import loud_vnm_16_nl0_ce0 :- csv { resource = "data/loud_vnm_16_nl0_ce0.csv.gz" } .
-@import machine_vi_23_nl0_ce0 :- csv { resource = "data/machine_vi_23_nl0_ce0.csv.gz" } .
-@import make_ad_5_nl0_ce0 :- csv { resource = "data/make_ad_5_nl0_ce0.csv.gz" } .
-@import map_vi_57_nl0_ce0 :- csv { resource = "data/map_vi_57_nl0_ce0.csv.gz" } .
-@import meal_vnm_27_nl0_ce0 :- csv { resource = "data/meal_vnm_27_nl0_ce0.csv.gz" } .
-@import mixed_vi_2_nl0_ce0 :- csv { resource = "data/mixed_vi_2_nl0_ce0.csv.gz" } .
-@import moon_vi_20_nl0_ce0 :- csv { resource = "data/moon_vi_20_nl0_ce0.csv.gz" } .
-@import music_vi_43_nl0_ce0 :- csv { resource = "data/music_vi_43_nl0_ce0.csv.gz" } .
-@import must_vnm_57_nl0_ce0 :- csv { resource = "data/must_vnm_57_nl0_ce0.csv.gz" } .
-@import nail_ad_28_nl0_ce0 :- csv { resource = "data/nail_ad_28_nl0_ce0.csv.gz" } .
-@import natural_ad_44_nl0_ce0 :- csv { resource = "data/natural_ad_44_nl0_ce0.csv.gz" } .
-@import need_vnm_59_nl0_ce0 :- csv { resource = "data/need_vnm_59_nl0_ce0.csv.gz" } .
-@import nerve_vh_47_nl0_ce0 :- csv { resource = "data/nerve_vh_47_nl0_ce0.csv.gz" } .
-@import news_ad_17_nl0_ce0 :- csv { resource = "data/news_ad_17_nl0_ce0.csv.gz" } .
-@import new_vnm_62_nl0_ce0 :- csv { resource = "data/new_vnm_62_nl0_ce0.csv.gz" } .
-@import nose_vh_28_nl0_ce0 :- csv { resource = "data/nose_vh_28_nl0_ce0.csv.gz" } .
-@import note_vh_24_nl0_ce0 :- csv { resource = "data/note_vh_24_nl0_ce0.csv.gz" } .
-@import opinion_vi_9_nl0_ce0 :- csv { resource = "data/opinion_vi_9_nl0_ce0.csv.gz" } .
-@import organization_ad_59_nl0_ce0 :- csv { resource = "data/organization_ad_59_nl0_ce0.csv.gz" } .
-@import ornament_vh_17_nl0_ce0 :- csv { resource = "data/ornament_vh_17_nl0_ce0.csv.gz" } .
-@import owner_vh_26_nl0_ce0 :- csv { resource = "data/owner_vh_26_nl0_ce0.csv.gz" } .
-@import paint_vnm_2_nl0_ce0 :- csv { resource = "data/paint_vnm_2_nl0_ce0.csv.gz" } .
-@import paper_vh_35_nl0_ce0 :- csv { resource = "data/paper_vh_35_nl0_ce0.csv.gz" } .
-@import parallel_ad_41_nl0_ce0 :- csv { resource = "data/parallel_ad_41_nl0_ce0.csv.gz" } .
-@import pass_vi_46_nl0_ce0 :- csv { resource = "data/pass_vi_46_nl0_ce0.csv.gz" } .
-@import past_vh_49_nl0_ce0 :- csv { resource = "data/past_vh_49_nl0_ce0.csv.gz" } .
-@import pencil_vh_4_nl0_ce0 :- csv { resource = "data/pencil_vh_4_nl0_ce0.csv.gz" } .
-@import pen_vh_15_nl0_ce0 :- csv { resource = "data/pen_vh_15_nl0_ce0.csv.gz" } .
-@import pipe_ad_2_nl0_ce0 :- csv { resource = "data/pipe_ad_2_nl0_ce0.csv.gz" } .
-@import place_vi_6_nl0_ce0 :- csv { resource = "data/place_vi_6_nl0_ce0.csv.gz" } .
-@import plough_vnm_55_nl0_ce0 :- csv { resource = "data/plough_vnm_55_nl0_ce0.csv.gz" } .
-@import poor_vh_12_nl0_ce0 :- csv { resource = "data/poor_vh_12_nl0_ce0.csv.gz" } .
-@import poor_vnm_5_nl0_ce0 :- csv { resource = "data/poor_vnm_5_nl0_ce0.csv.gz" } .
-@import porter_vi_55_nl0_ce0 :- csv { resource = "data/porter_vi_55_nl0_ce0.csv.gz" } .
-@import possible_ad_21_nl0_ce0 :- csv { resource = "data/possible_ad_21_nl0_ce0.csv.gz" } .
-@import power_vi_19_nl0_ce0 :- csv { resource = "data/power_vi_19_nl0_ce0.csv.gz" } .
-@import present_vnm_11_nl0_ce0 :- csv { resource = "data/present_vnm_11_nl0_ce0.csv.gz" } .
-@import private_vh_55_nl0_ce0 :- csv { resource = "data/private_vh_55_nl0_ce0.csv.gz" } .
-@import prove_vh_13_nl0_ce0 :- csv { resource = "data/prove_vh_13_nl0_ce0.csv.gz" } .
-@import publish_ad_18_nl0_ce0 :- csv { resource = "data/publish_ad_18_nl0_ce0.csv.gz" } .
-@import pull_vi_35_nl0_ce0 :- csv { resource = "data/pull_vi_35_nl0_ce0.csv.gz" } .
-@import quiet_ad_19_nl0_ce0 :- csv { resource = "data/quiet_ad_19_nl0_ce0.csv.gz" } .
-@import raise_vi_29_nl0_ce0 :- csv { resource = "data/raise_vi_29_nl0_ce0.csv.gz" } .
-@import ready_vnm_6_nl0_ce0 :- csv { resource = "data/ready_vnm_6_nl0_ce0.csv.gz" } .
-@import record_vi_37_nl0_ce0 :- csv { resource = "data/record_vi_37_nl0_ce0.csv.gz" } .
-@import record_vnm_44_nl0_ce0 :- csv { resource = "data/record_vnm_44_nl0_ce0.csv.gz" } .
-@import regret_vnm_40_nl0_ce0 :- csv { resource = "data/regret_vnm_40_nl0_ce0.csv.gz" } .
-@import reply_vi_42_nl0_ce0 :- csv { resource = "data/reply_vi_42_nl0_ce0.csv.gz" } .
-@import report_vnm_1_nl0_ce0 :- csv { resource = "data/report_vnm_1_nl0_ce0.csv.gz" } .
-@import representative_vh_34_nl0_ce0 :- csv { resource = "data/representative_vh_34_nl0_ce0.csv.gz" } .
-@import respect_vnm_7_nl0_ce0 :- csv { resource = "data/respect_vnm_7_nl0_ce0.csv.gz" } .
-@import ring_vh_3_nl0_ce0 :- csv { resource = "data/ring_vh_3_nl0_ce0.csv.gz" } .
-@import run_ad_24_nl0_ce0 :- csv { resource = "data/run_ad_24_nl0_ce0.csv.gz" } .
-@import scissors_vnm_38_nl0_ce0 :- csv { resource = "data/scissors_vnm_38_nl0_ce0.csv.gz" } .
-@import seat_vh_50_nl0_ce0 :- csv { resource = "data/seat_vh_50_nl0_ce0.csv.gz" } .
-@import secret_vnm_56_nl0_ce0 :- csv { resource = "data/secret_vnm_56_nl0_ce0.csv.gz" } .
-@import seed_vi_27_nl0_ce0 :- csv { resource = "data/seed_vi_27_nl0_ce0.csv.gz" } .
-@import see_ad_42_nl0_ce0 :- csv { resource = "data/see_ad_42_nl0_ce0.csv.gz" } .
-@import selection_vh_6_nl0_ce0 :- csv { resource = "data/selection_vh_6_nl0_ce0.csv.gz" } .
-@import separate_vnm_24_nl0_ce0 :- csv { resource = "data/separate_vnm_24_nl0_ce0.csv.gz" } .
-@import sex_vnm_42_nl0_ce0 :- csv { resource = "data/sex_vnm_42_nl0_ce0.csv.gz" } .
-@import shake_ad_37_nl0_ce0 :- csv { resource = "data/shake_ad_37_nl0_ce0.csv.gz" } .
-@import share_ad_50_nl0_ce0 :- csv { resource = "data/share_ad_50_nl0_ce0.csv.gz" } .
-@import shoe_vh_57_nl0_ce0 :- csv { resource = "data/shoe_vh_57_nl0_ce0.csv.gz" } .
-@import shut_vnm_52_nl0_ce0 :- csv { resource = "data/shut_vnm_52_nl0_ce0.csv.gz" } .
-@import sing_ad_58_nl0_ce0 :- csv { resource = "data/sing_ad_58_nl0_ce0.csv.gz" } .
-@import sky_ad_15_nl0_ce0 :- csv { resource = "data/sky_ad_15_nl0_ce0.csv.gz" } .
-@import snake_vh_29_nl0_ce0 :- csv { resource = "data/snake_vh_29_nl0_ce0.csv.gz" } .
-@import sneeze_vh_53_nl0_ce0 :- csv { resource = "data/sneeze_vh_53_nl0_ce0.csv.gz" } .
-@import society_vi_1_nl0_ce0 :- csv { resource = "data/society_vi_1_nl0_ce0.csv.gz" } .
-@import soup_vi_22_nl0_ce0 :- csv { resource = "data/soup_vi_22_nl0_ce0.csv.gz" } .
-@import special_vnm_29_nl0_ce0 :- csv { resource = "data/special_vnm_29_nl0_ce0.csv.gz" } .
-@import spoon_ad_34_nl0_ce0 :- csv { resource = "data/spoon_ad_34_nl0_ce0.csv.gz" } .
-@import stamp_ad_12_nl0_ce0 :- csv { resource = "data/stamp_ad_12_nl0_ce0.csv.gz" } .
-@import sticky_vnm_14_nl0_ce0 :- csv { resource = "data/sticky_vnm_14_nl0_ce0.csv.gz" } .
-@import stick_vh_30_nl0_ce0 :- csv { resource = "data/stick_vh_30_nl0_ce0.csv.gz" } .
-@import stiff_vi_5_nl0_ce0 :- csv { resource = "data/stiff_vi_5_nl0_ce0.csv.gz" } .
-@import stone_vi_44_nl0_ce0 :- csv { resource = "data/stone_vi_44_nl0_ce0.csv.gz" } .
-@import stop_vh_21_nl0_ce0 :- csv { resource = "data/stop_vh_21_nl0_ce0.csv.gz" } .
-@import straight_vh_54_nl0_ce0 :- csv { resource = "data/straight_vh_54_nl0_ce0.csv.gz" } .
-@import strong_vi_31_nl0_ce0 :- csv { resource = "data/strong_vi_31_nl0_ce0.csv.gz" } .
-@import structure_vh_22_nl0_ce0 :- csv { resource = "data/structure_vh_22_nl0_ce0.csv.gz" } .
-@import sweet_vnm_37_nl0_ce0 :- csv { resource = "data/sweet_vnm_37_nl0_ce0.csv.gz" } .
-@import test_ad_1_nl0_ce0 :- csv { resource = "data/test_ad_1_nl0_ce0.csv.gz" } .
-@import test_vi_33_nl0_ce0 :- csv { resource = "data/test_vi_33_nl0_ce0.csv.gz" } .
-@import thank_ad_16_nl0_ce0 :- csv { resource = "data/thank_ad_16_nl0_ce0.csv.gz" } .
-@import time_vnm_9_nl0_ce0 :- csv { resource = "data/time_vnm_9_nl0_ce0.csv.gz" } .
-@import tree_vi_39_nl0_ce0 :- csv { resource = "data/tree_vi_39_nl0_ce0.csv.gz" } .
-@import umbrella_vnm_41_nl0_ce0 :- csv { resource = "data/umbrella_vnm_41_nl0_ce0.csv.gz" } .
-@import visit_ad_45_nl0_ce0 :- csv { resource = "data/visit_ad_45_nl0_ce0.csv.gz" } .
-@import visit_vi_26_nl0_ce0 :- csv { resource = "data/visit_vi_26_nl0_ce0.csv.gz" } .
-@import voice_vnm_49_nl0_ce0 :- csv { resource = "data/voice_vnm_49_nl0_ce0.csv.gz" } .
-@import wall_vi_7_nl0_ce0 :- csv { resource = "data/wall_vi_7_nl0_ce0.csv.gz" } .
-@import want_ad_30_nl0_ce0 :- csv { resource = "data/want_ad_30_nl0_ce0.csv.gz" } .
-@import warn_vh_1_nl0_ce0 :- csv { resource = "data/warn_vh_1_nl0_ce0.csv.gz" } .
-@import wash_vh_23_nl0_ce0 :- csv { resource = "data/wash_vh_23_nl0_ce0.csv.gz" } .
-@import watch_vnm_61_nl0_ce0 :- csv { resource = "data/watch_vnm_61_nl0_ce0.csv.gz" } .
-@import wax_vnm_46_nl0_ce0 :- csv { resource = "data/wax_vnm_46_nl0_ce0.csv.gz" } .
-@import wear_ad_25_nl0_ce0 :- csv { resource = "data/wear_ad_25_nl0_ce0.csv.gz" } .
-@import whip_vh_11_nl0_ce0 :- csv { resource = "data/whip_vh_11_nl0_ce0.csv.gz" } .
-@import whistle_vh_31_nl0_ce0 :- csv { resource = "data/whistle_vh_31_nl0_ce0.csv.gz" } .
-@import will_ad_7_nl0_ce0 :- csv { resource = "data/will_ad_7_nl0_ce0.csv.gz" } .
-@import wind_vnm_25_nl0_ce0 :- csv { resource = "data/wind_vnm_25_nl0_ce0.csv.gz" } .
-@import wing_vh_14_nl0_ce0 :- csv { resource = "data/wing_vh_14_nl0_ce0.csv.gz" } .
-@import winter_vh_16_nl0_ce0 :- csv { resource = "data/winter_vh_16_nl0_ce0.csv.gz" } .
-@import woman_vnm_31_nl0_ce0 :- csv { resource = "data/woman_vnm_31_nl0_ce0.csv.gz" } .
-@import work_vi_18_nl0_ce0 :- csv { resource = "data/work_vi_18_nl0_ce0.csv.gz" } .
-@import worm_ad_33_nl0_ce0 :- csv { resource = "data/worm_ad_33_nl0_ce0.csv.gz" } .
-@import worry_ad_4_nl0_ce0 :- csv { resource = "data/worry_ad_4_nl0_ce0.csv.gz" } .
-@import write_vh_56_nl0_ce0 :- csv { resource = "data/write_vh_56_nl0_ce0.csv.gz" } .
+@import act_vnm_8_nl0_ce0 from csv { resource: "data/act_vnm_8_nl0_ce0.csv.gz" } .
+@import air_ad_39_nl0_ce0 from csv { resource: "data/air_ad_39_nl0_ce0.csv.gz" } .
+@import amount_vnm_4_nl0_ce0 from csv { resource: "data/amount_vnm_4_nl0_ce0.csv.gz" } .
+@import apparatus_vnm_47_nl0_ce0 from csv { resource: "data/apparatus_vnm_47_nl0_ce0.csv.gz" } .
+@import attack_vi_51_nl0_ce0 from csv { resource: "data/attack_vi_51_nl0_ce0.csv.gz" } .
+@import automatic_ad_29_nl0_ce0 from csv { resource: "data/automatic_ad_29_nl0_ce0.csv.gz" } .
+@import automatic_vnm_22_nl0_ce0 from csv { resource: "data/automatic_vnm_22_nl0_ce0.csv.gz" } .
+@import avoid_vh_18_nl0_ce0 from csv { resource: "data/avoid_vh_18_nl0_ce0.csv.gz" } .
+@import avoid_vi_32_nl0_ce0 from csv { resource: "data/avoid_vi_32_nl0_ce0.csv.gz" } .
+@import back_ad_62_nl0_ce0 from csv { resource: "data/back_ad_62_nl0_ce0.csv.gz" } .
+@import bag_vh_38_nl0_ce0 from csv { resource: "data/bag_vh_38_nl0_ce0.csv.gz" } .
+@import base_vh_64_nl0_ce0 from csv { resource: "data/base_vh_64_nl0_ce0.csv.gz" } .
+@import bath_ad_14_nl0_ce0 from csv { resource: "data/bath_ad_14_nl0_ce0.csv.gz" } .
+@import become_ad_32_nl0_ce0 from csv { resource: "data/become_ad_32_nl0_ce0.csv.gz" } .
+@import become_vh_45_nl0_ce0 from csv { resource: "data/become_vh_45_nl0_ce0.csv.gz" } .
+@import bed_ad_53_nl0_ce0 from csv { resource: "data/bed_ad_53_nl0_ce0.csv.gz" } .
+@import behavior_vi_59_nl0_ce0 from csv { resource: "data/behavior_vi_59_nl0_ce0.csv.gz" } .
+@import belong_vnm_18_nl0_ce0 from csv { resource: "data/belong_vnm_18_nl0_ce0.csv.gz" } .
+@import birth_vi_15_nl0_ce0 from csv { resource: "data/birth_vi_15_nl0_ce0.csv.gz" } .
+@import book_vh_42_nl0_ce0 from csv { resource: "data/book_vh_42_nl0_ce0.csv.gz" } .
+@import branch_vi_11_nl0_ce0 from csv { resource: "data/branch_vi_11_nl0_ce0.csv.gz" } .
+@import brick_vi_62_nl0_ce0 from csv { resource: "data/brick_vi_62_nl0_ce0.csv.gz" } .
+@import bright_vi_12_nl0_ce0 from csv { resource: "data/bright_vi_12_nl0_ce0.csv.gz" } .
+@import bucket_vh_8_nl0_ce0 from csv { resource: "data/bucket_vh_8_nl0_ce0.csv.gz" } .
+@import building_vh_33_nl0_ce0 from csv { resource: "data/building_vh_33_nl0_ce0.csv.gz" } .
+@import buy_vh_62_nl0_ce0 from csv { resource: "data/buy_vh_62_nl0_ce0.csv.gz" } .
+@import buy_vnm_20_nl0_ce0 from csv { resource: "data/buy_vnm_20_nl0_ce0.csv.gz" } .
+@import cause_ad_31_nl0_ce0 from csv { resource: "data/cause_ad_31_nl0_ce0.csv.gz" } .
+@import certain_vnm_3_nl0_ce0 from csv { resource: "data/certain_vnm_3_nl0_ce0.csv.gz" } .
+@import check_vi_49_nl0_ce0 from csv { resource: "data/check_vi_49_nl0_ce0.csv.gz" } .
+@import chemical_ad_20_nl0_ce0 from csv { resource: "data/chemical_ad_20_nl0_ce0.csv.gz" } .
+@import chess_ad_52_nl0_ce0 from csv { resource: "data/chess_ad_52_nl0_ce0.csv.gz" } .
+@import chief_vnm_17_nl0_ce0 from csv { resource: "data/chief_vnm_17_nl0_ce0.csv.gz" } .
+@import chief_vnm_30_nl0_ce0 from csv { resource: "data/chief_vnm_30_nl0_ce0.csv.gz" } .
+@import chin_vnm_13_nl0_ce0 from csv { resource: "data/chin_vnm_13_nl0_ce0.csv.gz" } .
+@import circle_vnm_51_nl0_ce0 from csv { resource: "data/circle_vnm_51_nl0_ce0.csv.gz" } .
+@import clear_vi_64_nl0_ce0 from csv { resource: "data/clear_vi_64_nl0_ce0.csv.gz" } .
+@import collect_vh_19_nl0_ce0 from csv { resource: "data/collect_vh_19_nl0_ce0.csv.gz" } .
+@import comb_vi_52_nl0_ce0 from csv { resource: "data/comb_vi_52_nl0_ce0.csv.gz" } .
+@import committee_vnm_15_nl0_ce0 from csv { resource: "data/committee_vnm_15_nl0_ce0.csv.gz" } .
+@import complain_vh_5_nl0_ce0 from csv { resource: "data/complain_vh_5_nl0_ce0.csv.gz" } .
+@import condition_ad_35_nl0_ce0 from csv { resource: "data/condition_ad_35_nl0_ce0.csv.gz" } .
+@import contact_vh_58_nl0_ce0 from csv { resource: "data/contact_vh_58_nl0_ce0.csv.gz" } .
+@import control_ad_11_nl0_ce0 from csv { resource: "data/control_ad_11_nl0_ce0.csv.gz" } .
+@import control_vh_39_nl0_ce0 from csv { resource: "data/control_vh_39_nl0_ce0.csv.gz" } .
+@import copy_vnm_23_nl0_ce0 from csv { resource: "data/copy_vnm_23_nl0_ce0.csv.gz" } .
+@import cover_vi_17_nl0_ce0 from csv { resource: "data/cover_vi_17_nl0_ce0.csv.gz" } .
+@import cruel_ad_54_nl0_ce0 from csv { resource: "data/cruel_ad_54_nl0_ce0.csv.gz" } .
+@import curve_vi_58_nl0_ce0 from csv { resource: "data/curve_vi_58_nl0_ce0.csv.gz" } .
+@import cut_vi_25_nl0_ce0 from csv { resource: "data/cut_vi_25_nl0_ce0.csv.gz" } .
+@import damage_vi_61_nl0_ce0 from csv { resource: "data/damage_vi_61_nl0_ce0.csv.gz" } .
+@import danger_vi_53_nl0_ce0 from csv { resource: "data/danger_vi_53_nl0_ce0.csv.gz" } .
+@import degree_vh_32_nl0_ce0 from csv { resource: "data/degree_vh_32_nl0_ce0.csv.gz" } .
+@import delicate_ad_6_nl0_ce0 from csv { resource: "data/delicate_ad_6_nl0_ce0.csv.gz" } .
+@import detail_vh_48_nl0_ce0 from csv { resource: "data/detail_vh_48_nl0_ce0.csv.gz" } .
+@import disgust_ad_8_nl0_ce0 from csv { resource: "data/disgust_ad_8_nl0_ce0.csv.gz" } .
+@import division_vh_2_nl0_ce0 from csv { resource: "data/division_vh_2_nl0_ce0.csv.gz" } .
+@import do_vnm_58_nl0_ce0 from csv { resource: "data/do_vnm_58_nl0_ce0.csv.gz" } .
+@import dress_ad_55_nl0_ce0 from csv { resource: "data/dress_ad_55_nl0_ce0.csv.gz" } .
+@import drink_vh_10_nl0_ce0 from csv { resource: "data/drink_vh_10_nl0_ce0.csv.gz" } .
+@import drive_vh_37_nl0_ce0 from csv { resource: "data/drive_vh_37_nl0_ce0.csv.gz" } .
+@import early_vi_56_nl0_ce0 from csv { resource: "data/early_vi_56_nl0_ce0.csv.gz" } .
+@import eat_vnm_63_nl0_ce0 from csv { resource: "data/eat_vnm_63_nl0_ce0.csv.gz" } .
+@import effect_vnm_34_nl0_ce0 from csv { resource: "data/effect_vnm_34_nl0_ce0.csv.gz" } .
+@import enable_ad_9_nl0_ce0 from csv { resource: "data/enable_ad_9_nl0_ce0.csv.gz" } .
+@import error_vnm_43_nl0_ce0 from csv { resource: "data/error_vnm_43_nl0_ce0.csv.gz" } .
+@import examine_ad_26_nl0_ce0 from csv { resource: "data/examine_ad_26_nl0_ce0.csv.gz" } .
+@import expect_vnm_21_nl0_ce0 from csv { resource: "data/expect_vnm_21_nl0_ce0.csv.gz" } .
+@import feather_vi_21_nl0_ce0 from csv { resource: "data/feather_vi_21_nl0_ce0.csv.gz" } .
+@import fill_vh_46_nl0_ce0 from csv { resource: "data/fill_vh_46_nl0_ce0.csv.gz" } .
+@import flower_vi_30_nl0_ce0 from csv { resource: "data/flower_vi_30_nl0_ce0.csv.gz" } .
+@import fold_vnm_53_nl0_ce0 from csv { resource: "data/fold_vnm_53_nl0_ce0.csv.gz" } .
+@import force_vnm_19_nl0_ce0 from csv { resource: "data/force_vnm_19_nl0_ce0.csv.gz" } .
+@import forgive_vi_24_nl0_ce0 from csv { resource: "data/forgive_vi_24_nl0_ce0.csv.gz" } .
+@import friend_ad_22_nl0_ce0 from csv { resource: "data/friend_ad_22_nl0_ce0.csv.gz" } .
+@import fruit_vi_28_nl0_ce0 from csv { resource: "data/fruit_vi_28_nl0_ce0.csv.gz" } .
+@import gain_ad_46_nl0_ce0 from csv { resource: "data/gain_ad_46_nl0_ce0.csv.gz" } .
+@import garden_vi_3_nl0_ce0 from csv { resource: "data/garden_vi_3_nl0_ce0.csv.gz" } .
+@import glove_vi_63_nl0_ce0 from csv { resource: "data/glove_vi_63_nl0_ce0.csv.gz" } .
+@import government_vh_9_nl0_ce0 from csv { resource: "data/government_vh_9_nl0_ce0.csv.gz" } .
+@import green_ad_27_nl0_ce0 from csv { resource: "data/green_ad_27_nl0_ce0.csv.gz" } .
+@import guide_vh_27_nl0_ce0 from csv { resource: "data/guide_vh_27_nl0_ce0.csv.gz" } .
+@import hanging_vi_16_nl0_ce0 from csv { resource: "data/hanging_vi_16_nl0_ce0.csv.gz" } .
+@import harbor_vi_8_nl0_ce0 from csv { resource: "data/harbor_vi_8_nl0_ce0.csv.gz" } .
+@import hard_vnm_36_nl0_ce0 from csv { resource: "data/hard_vnm_36_nl0_ce0.csv.gz" } .
+@import hat_vnm_12_nl0_ce0 from csv { resource: "data/hat_vnm_12_nl0_ce0.csv.gz" } .
+@import head_vnm_28_nl0_ce0 from csv { resource: "data/head_vnm_28_nl0_ce0.csv.gz" } .
+@import hide_vh_20_nl0_ce0 from csv { resource: "data/hide_vh_20_nl0_ce0.csv.gz" } .
+@import ice_vi_13_nl0_ce0 from csv { resource: "data/ice_vi_13_nl0_ce0.csv.gz" } .
+@import imagine_ad_23_nl0_ce0 from csv { resource: "data/imagine_ad_23_nl0_ce0.csv.gz" } .
+@import important_vh_7_nl0_ce0 from csv { resource: "data/important_vh_7_nl0_ce0.csv.gz" } .
+@import impulse_ad_10_nl0_ce0 from csv { resource: "data/impulse_ad_10_nl0_ce0.csv.gz" } .
+@import insurance_vi_14_nl0_ce0 from csv { resource: "data/insurance_vi_14_nl0_ce0.csv.gz" } .
+@import insurance_vi_50_nl0_ce0 from csv { resource: "data/insurance_vi_50_nl0_ce0.csv.gz" } .
+@import join_vh_41_nl0_ce0 from csv { resource: "data/join_vh_41_nl0_ce0.csv.gz" } .
+@import keep_vnm_10_nl0_ce0 from csv { resource: "data/keep_vnm_10_nl0_ce0.csv.gz" } .
+@import last_vi_4_nl0_ce0 from csv { resource: "data/last_vi_4_nl0_ce0.csv.gz" } .
+@import last_vnm_26_nl0_ce0 from csv { resource: "data/last_vnm_26_nl0_ce0.csv.gz" } .
+@import last_vnm_35_nl0_ce0 from csv { resource: "data/last_vnm_35_nl0_ce0.csv.gz" } .
+@import laugh_ad_13_nl0_ce0 from csv { resource: "data/laugh_ad_13_nl0_ce0.csv.gz" } .
+@import laugh_vh_25_nl0_ce0 from csv { resource: "data/laugh_vh_25_nl0_ce0.csv.gz" } .
+@import learning_ad_36_nl0_ce0 from csv { resource: "data/learning_ad_36_nl0_ce0.csv.gz" } .
+@import leather_vh_52_nl0_ce0 from csv { resource: "data/leather_vh_52_nl0_ce0.csv.gz" } .
+@import library_ad_3_nl0_ce0 from csv { resource: "data/library_ad_3_nl0_ce0.csv.gz" } .
+@import limit_vnm_60_nl0_ce0 from csv { resource: "data/limit_vnm_60_nl0_ce0.csv.gz" } .
+@import line_vi_10_nl0_ce0 from csv { resource: "data/line_vi_10_nl0_ce0.csv.gz" } .
+@import look_vh_63_nl0_ce0 from csv { resource: "data/look_vh_63_nl0_ce0.csv.gz" } .
+@import loose_vnm_32_nl0_ce0 from csv { resource: "data/loose_vnm_32_nl0_ce0.csv.gz" } .
+@import loud_vnm_16_nl0_ce0 from csv { resource: "data/loud_vnm_16_nl0_ce0.csv.gz" } .
+@import machine_vi_23_nl0_ce0 from csv { resource: "data/machine_vi_23_nl0_ce0.csv.gz" } .
+@import make_ad_5_nl0_ce0 from csv { resource: "data/make_ad_5_nl0_ce0.csv.gz" } .
+@import map_vi_57_nl0_ce0 from csv { resource: "data/map_vi_57_nl0_ce0.csv.gz" } .
+@import meal_vnm_27_nl0_ce0 from csv { resource: "data/meal_vnm_27_nl0_ce0.csv.gz" } .
+@import mixed_vi_2_nl0_ce0 from csv { resource: "data/mixed_vi_2_nl0_ce0.csv.gz" } .
+@import moon_vi_20_nl0_ce0 from csv { resource: "data/moon_vi_20_nl0_ce0.csv.gz" } .
+@import music_vi_43_nl0_ce0 from csv { resource: "data/music_vi_43_nl0_ce0.csv.gz" } .
+@import must_vnm_57_nl0_ce0 from csv { resource: "data/must_vnm_57_nl0_ce0.csv.gz" } .
+@import nail_ad_28_nl0_ce0 from csv { resource: "data/nail_ad_28_nl0_ce0.csv.gz" } .
+@import natural_ad_44_nl0_ce0 from csv { resource: "data/natural_ad_44_nl0_ce0.csv.gz" } .
+@import need_vnm_59_nl0_ce0 from csv { resource: "data/need_vnm_59_nl0_ce0.csv.gz" } .
+@import nerve_vh_47_nl0_ce0 from csv { resource: "data/nerve_vh_47_nl0_ce0.csv.gz" } .
+@import news_ad_17_nl0_ce0 from csv { resource: "data/news_ad_17_nl0_ce0.csv.gz" } .
+@import new_vnm_62_nl0_ce0 from csv { resource: "data/new_vnm_62_nl0_ce0.csv.gz" } .
+@import nose_vh_28_nl0_ce0 from csv { resource: "data/nose_vh_28_nl0_ce0.csv.gz" } .
+@import note_vh_24_nl0_ce0 from csv { resource: "data/note_vh_24_nl0_ce0.csv.gz" } .
+@import opinion_vi_9_nl0_ce0 from csv { resource: "data/opinion_vi_9_nl0_ce0.csv.gz" } .
+@import organization_ad_59_nl0_ce0 from csv { resource: "data/organization_ad_59_nl0_ce0.csv.gz" } .
+@import ornament_vh_17_nl0_ce0 from csv { resource: "data/ornament_vh_17_nl0_ce0.csv.gz" } .
+@import owner_vh_26_nl0_ce0 from csv { resource: "data/owner_vh_26_nl0_ce0.csv.gz" } .
+@import paint_vnm_2_nl0_ce0 from csv { resource: "data/paint_vnm_2_nl0_ce0.csv.gz" } .
+@import paper_vh_35_nl0_ce0 from csv { resource: "data/paper_vh_35_nl0_ce0.csv.gz" } .
+@import parallel_ad_41_nl0_ce0 from csv { resource: "data/parallel_ad_41_nl0_ce0.csv.gz" } .
+@import pass_vi_46_nl0_ce0 from csv { resource: "data/pass_vi_46_nl0_ce0.csv.gz" } .
+@import past_vh_49_nl0_ce0 from csv { resource: "data/past_vh_49_nl0_ce0.csv.gz" } .
+@import pencil_vh_4_nl0_ce0 from csv { resource: "data/pencil_vh_4_nl0_ce0.csv.gz" } .
+@import pen_vh_15_nl0_ce0 from csv { resource: "data/pen_vh_15_nl0_ce0.csv.gz" } .
+@import pipe_ad_2_nl0_ce0 from csv { resource: "data/pipe_ad_2_nl0_ce0.csv.gz" } .
+@import place_vi_6_nl0_ce0 from csv { resource: "data/place_vi_6_nl0_ce0.csv.gz" } .
+@import plough_vnm_55_nl0_ce0 from csv { resource: "data/plough_vnm_55_nl0_ce0.csv.gz" } .
+@import poor_vh_12_nl0_ce0 from csv { resource: "data/poor_vh_12_nl0_ce0.csv.gz" } .
+@import poor_vnm_5_nl0_ce0 from csv { resource: "data/poor_vnm_5_nl0_ce0.csv.gz" } .
+@import porter_vi_55_nl0_ce0 from csv { resource: "data/porter_vi_55_nl0_ce0.csv.gz" } .
+@import possible_ad_21_nl0_ce0 from csv { resource: "data/possible_ad_21_nl0_ce0.csv.gz" } .
+@import power_vi_19_nl0_ce0 from csv { resource: "data/power_vi_19_nl0_ce0.csv.gz" } .
+@import present_vnm_11_nl0_ce0 from csv { resource: "data/present_vnm_11_nl0_ce0.csv.gz" } .
+@import private_vh_55_nl0_ce0 from csv { resource: "data/private_vh_55_nl0_ce0.csv.gz" } .
+@import prove_vh_13_nl0_ce0 from csv { resource: "data/prove_vh_13_nl0_ce0.csv.gz" } .
+@import publish_ad_18_nl0_ce0 from csv { resource: "data/publish_ad_18_nl0_ce0.csv.gz" } .
+@import pull_vi_35_nl0_ce0 from csv { resource: "data/pull_vi_35_nl0_ce0.csv.gz" } .
+@import quiet_ad_19_nl0_ce0 from csv { resource: "data/quiet_ad_19_nl0_ce0.csv.gz" } .
+@import raise_vi_29_nl0_ce0 from csv { resource: "data/raise_vi_29_nl0_ce0.csv.gz" } .
+@import ready_vnm_6_nl0_ce0 from csv { resource: "data/ready_vnm_6_nl0_ce0.csv.gz" } .
+@import record_vi_37_nl0_ce0 from csv { resource: "data/record_vi_37_nl0_ce0.csv.gz" } .
+@import record_vnm_44_nl0_ce0 from csv { resource: "data/record_vnm_44_nl0_ce0.csv.gz" } .
+@import regret_vnm_40_nl0_ce0 from csv { resource: "data/regret_vnm_40_nl0_ce0.csv.gz" } .
+@import reply_vi_42_nl0_ce0 from csv { resource: "data/reply_vi_42_nl0_ce0.csv.gz" } .
+@import report_vnm_1_nl0_ce0 from csv { resource: "data/report_vnm_1_nl0_ce0.csv.gz" } .
+@import representative_vh_34_nl0_ce0 from csv { resource: "data/representative_vh_34_nl0_ce0.csv.gz" } .
+@import respect_vnm_7_nl0_ce0 from csv { resource: "data/respect_vnm_7_nl0_ce0.csv.gz" } .
+@import ring_vh_3_nl0_ce0 from csv { resource: "data/ring_vh_3_nl0_ce0.csv.gz" } .
+@import run_ad_24_nl0_ce0 from csv { resource: "data/run_ad_24_nl0_ce0.csv.gz" } .
+@import scissors_vnm_38_nl0_ce0 from csv { resource: "data/scissors_vnm_38_nl0_ce0.csv.gz" } .
+@import seat_vh_50_nl0_ce0 from csv { resource: "data/seat_vh_50_nl0_ce0.csv.gz" } .
+@import secret_vnm_56_nl0_ce0 from csv { resource: "data/secret_vnm_56_nl0_ce0.csv.gz" } .
+@import seed_vi_27_nl0_ce0 from csv { resource: "data/seed_vi_27_nl0_ce0.csv.gz" } .
+@import see_ad_42_nl0_ce0 from csv { resource: "data/see_ad_42_nl0_ce0.csv.gz" } .
+@import selection_vh_6_nl0_ce0 from csv { resource: "data/selection_vh_6_nl0_ce0.csv.gz" } .
+@import separate_vnm_24_nl0_ce0 from csv { resource: "data/separate_vnm_24_nl0_ce0.csv.gz" } .
+@import sex_vnm_42_nl0_ce0 from csv { resource: "data/sex_vnm_42_nl0_ce0.csv.gz" } .
+@import shake_ad_37_nl0_ce0 from csv { resource: "data/shake_ad_37_nl0_ce0.csv.gz" } .
+@import share_ad_50_nl0_ce0 from csv { resource: "data/share_ad_50_nl0_ce0.csv.gz" } .
+@import shoe_vh_57_nl0_ce0 from csv { resource: "data/shoe_vh_57_nl0_ce0.csv.gz" } .
+@import shut_vnm_52_nl0_ce0 from csv { resource: "data/shut_vnm_52_nl0_ce0.csv.gz" } .
+@import sing_ad_58_nl0_ce0 from csv { resource: "data/sing_ad_58_nl0_ce0.csv.gz" } .
+@import sky_ad_15_nl0_ce0 from csv { resource: "data/sky_ad_15_nl0_ce0.csv.gz" } .
+@import snake_vh_29_nl0_ce0 from csv { resource: "data/snake_vh_29_nl0_ce0.csv.gz" } .
+@import sneeze_vh_53_nl0_ce0 from csv { resource: "data/sneeze_vh_53_nl0_ce0.csv.gz" } .
+@import society_vi_1_nl0_ce0 from csv { resource: "data/society_vi_1_nl0_ce0.csv.gz" } .
+@import soup_vi_22_nl0_ce0 from csv { resource: "data/soup_vi_22_nl0_ce0.csv.gz" } .
+@import special_vnm_29_nl0_ce0 from csv { resource: "data/special_vnm_29_nl0_ce0.csv.gz" } .
+@import spoon_ad_34_nl0_ce0 from csv { resource: "data/spoon_ad_34_nl0_ce0.csv.gz" } .
+@import stamp_ad_12_nl0_ce0 from csv { resource: "data/stamp_ad_12_nl0_ce0.csv.gz" } .
+@import sticky_vnm_14_nl0_ce0 from csv { resource: "data/sticky_vnm_14_nl0_ce0.csv.gz" } .
+@import stick_vh_30_nl0_ce0 from csv { resource: "data/stick_vh_30_nl0_ce0.csv.gz" } .
+@import stiff_vi_5_nl0_ce0 from csv { resource: "data/stiff_vi_5_nl0_ce0.csv.gz" } .
+@import stone_vi_44_nl0_ce0 from csv { resource: "data/stone_vi_44_nl0_ce0.csv.gz" } .
+@import stop_vh_21_nl0_ce0 from csv { resource: "data/stop_vh_21_nl0_ce0.csv.gz" } .
+@import straight_vh_54_nl0_ce0 from csv { resource: "data/straight_vh_54_nl0_ce0.csv.gz" } .
+@import strong_vi_31_nl0_ce0 from csv { resource: "data/strong_vi_31_nl0_ce0.csv.gz" } .
+@import structure_vh_22_nl0_ce0 from csv { resource: "data/structure_vh_22_nl0_ce0.csv.gz" } .
+@import sweet_vnm_37_nl0_ce0 from csv { resource: "data/sweet_vnm_37_nl0_ce0.csv.gz" } .
+@import test_ad_1_nl0_ce0 from csv { resource: "data/test_ad_1_nl0_ce0.csv.gz" } .
+@import test_vi_33_nl0_ce0 from csv { resource: "data/test_vi_33_nl0_ce0.csv.gz" } .
+@import thank_ad_16_nl0_ce0 from csv { resource: "data/thank_ad_16_nl0_ce0.csv.gz" } .
+@import time_vnm_9_nl0_ce0 from csv { resource: "data/time_vnm_9_nl0_ce0.csv.gz" } .
+@import tree_vi_39_nl0_ce0 from csv { resource: "data/tree_vi_39_nl0_ce0.csv.gz" } .
+@import umbrella_vnm_41_nl0_ce0 from csv { resource: "data/umbrella_vnm_41_nl0_ce0.csv.gz" } .
+@import visit_ad_45_nl0_ce0 from csv { resource: "data/visit_ad_45_nl0_ce0.csv.gz" } .
+@import visit_vi_26_nl0_ce0 from csv { resource: "data/visit_vi_26_nl0_ce0.csv.gz" } .
+@import voice_vnm_49_nl0_ce0 from csv { resource: "data/voice_vnm_49_nl0_ce0.csv.gz" } .
+@import wall_vi_7_nl0_ce0 from csv { resource: "data/wall_vi_7_nl0_ce0.csv.gz" } .
+@import want_ad_30_nl0_ce0 from csv { resource: "data/want_ad_30_nl0_ce0.csv.gz" } .
+@import warn_vh_1_nl0_ce0 from csv { resource: "data/warn_vh_1_nl0_ce0.csv.gz" } .
+@import wash_vh_23_nl0_ce0 from csv { resource: "data/wash_vh_23_nl0_ce0.csv.gz" } .
+@import watch_vnm_61_nl0_ce0 from csv { resource: "data/watch_vnm_61_nl0_ce0.csv.gz" } .
+@import wax_vnm_46_nl0_ce0 from csv { resource: "data/wax_vnm_46_nl0_ce0.csv.gz" } .
+@import wear_ad_25_nl0_ce0 from csv { resource: "data/wear_ad_25_nl0_ce0.csv.gz" } .
+@import whip_vh_11_nl0_ce0 from csv { resource: "data/whip_vh_11_nl0_ce0.csv.gz" } .
+@import whistle_vh_31_nl0_ce0 from csv { resource: "data/whistle_vh_31_nl0_ce0.csv.gz" } .
+@import will_ad_7_nl0_ce0 from csv { resource: "data/will_ad_7_nl0_ce0.csv.gz" } .
+@import wind_vnm_25_nl0_ce0 from csv { resource: "data/wind_vnm_25_nl0_ce0.csv.gz" } .
+@import wing_vh_14_nl0_ce0 from csv { resource: "data/wing_vh_14_nl0_ce0.csv.gz" } .
+@import winter_vh_16_nl0_ce0 from csv { resource: "data/winter_vh_16_nl0_ce0.csv.gz" } .
+@import woman_vnm_31_nl0_ce0 from csv { resource: "data/woman_vnm_31_nl0_ce0.csv.gz" } .
+@import work_vi_18_nl0_ce0 from csv { resource: "data/work_vi_18_nl0_ce0.csv.gz" } .
+@import worm_ad_33_nl0_ce0 from csv { resource: "data/worm_ad_33_nl0_ce0.csv.gz" } .
+@import worry_ad_4_nl0_ce0 from csv { resource: "data/worry_ad_4_nl0_ce0.csv.gz" } .
+@import write_vh_56_nl0_ce0 from csv { resource: "data/write_vh_56_nl0_ce0.csv.gz" } .
 
 
 %% Rules

@@ -30,7 +30,7 @@ To run this analysis with custom DOOP input you have to:
 8. configure the input directory in constant-folding.rls  
 `sed -i 's/.tsv.gz/.facts/g' constant-folding.rls`
 9. run nemo  
-`/path/to/nemo/nemo/target/release/nmo constant-folding.rls -s`
+`/path/to/nemo/target/release/nmo -P constant-folding.rls`
 
 
 

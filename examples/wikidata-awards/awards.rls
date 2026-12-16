@@ -7,7 +7,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
 %%%% import arbitrary triples from Wikidata
-@import wdTriple :- sparql{ endpoint = <https://query.wikidata.org/sparql> } .
+@import wdTriple from sparql{ endpoint: <https://query-next.wikidata.org/sparql> } .
 
 %%% find awards received by Douglas Adams, together with their labels
 awards(?award, ?awardLabel) :-
@@ -18,4 +18,4 @@ awards(?award, ?awardLabel) :-
 awardsByLanguage(LANG(?label), STR(?label), ?award) :- awards(?award, ?label) .
 
 @output awardsByLanguage .
-@export awardsByLanguage :- csv{} .
+@export awardsByLanguage to csv{} .
