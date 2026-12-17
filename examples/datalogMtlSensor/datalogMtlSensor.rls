@@ -30,7 +30,7 @@ SameLocation("sensor1", "sensor2"). % Always holds
 
 %% Translated rules 
 
-%%% aux rule to combine intervals
+% aux rule to combine intervals
 HighTemperatureSometimes(?Sensor, ?StartA, ?EndB) :- 
     HighTemperatureSometimes(?Sensor, ?StartA, ?EndA),
     HighTemperatureSometimes(?Sensor, ?StartB, ?EndB),
@@ -39,7 +39,7 @@ HighTemperatureSometimes(?Sensor, ?StartA, ?EndB) :-
     ?StartA <= ?StartB,
     ?EndA <= ?EndB.
 
-%%% aux rule to combine intervals
+% aux rule to combine intervals
 Overheat(?Sensor, ?StartA, ?EndB) :- 
     Overheat(?Sensor, ?StartA, ?EndA),
     Overheat(?Sensor, ?StartB, ?EndB),
@@ -48,7 +48,7 @@ Overheat(?Sensor, ?StartA, ?EndB) :-
     ?StartA <= ?StartB,
     ?EndA <= ?EndB.
 
-%%% corresponds to rule 1
+% corresponds to rule 1
 Overheat(?Sensor, ?Start + 10.0, ?End) :- 
     HighTemperature(?Sensor, ?Start, ?End), 
     ?End - ?Start >= 10.0.
@@ -62,7 +62,7 @@ Overheat(?Sensor, ?Start + 20.0, ?End) :-
     HighTemperatureSometimes(?Sensor, ?Start, ?End), 
     ?End - ?Start >= 20.0.
 
-%%% corresponds to rule  3 (slightly altered since we do not have nullary predicates)
+% corresponds to rule  3 (slightly altered since we do not have nullary predicates)
 Alert(?SensorA, MAX(?StartA, ?StartB), MIN(?EndA, ?EndB)), Alert(?SensorB, MAX(?StartA, ?StartB), MIN(?EndA, ?EndB)) :- 
     Overheat(?SensorA, ?StartA, ?EndA), 
     Overheat(?SensorB, ?StartB, ?EndB), 

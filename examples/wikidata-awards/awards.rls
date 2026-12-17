@@ -6,15 +6,15 @@
 @prefix wdt: <http://www.wikidata.org/prop/direct/> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 
-%%%% import arbitrary triples from Wikidata
+% import arbitrary triples from Wikidata
 @import wdTriple from sparql{ endpoint: <https://query-next.wikidata.org/sparql> } .
 
-%%% find awards received by Douglas Adams, together with their labels
+% find awards received by Douglas Adams, together with their labels
 awards(?award, ?awardLabel) :-
   wdTriple(wd:Q42, wdt:P166, ?award),
   wdTriple(?award, rdfs:label, ?awardLabel) .
 
-%%% split the award labels into text and language
+% split the award labels into text and language
 awardsByLanguage(LANG(?label), STR(?label), ?award) :- awards(?award, ?label) .
 
 @output awardsByLanguage .
