@@ -94,7 +94,7 @@ project_reject(?project) :-
     endangered(?species).
 
 %%% A project is approved if it is not rejected.
-project_approved(?project) :- project(?project), ~project_reject(?project).
+project_approved(?project) :- project(?project), not project_reject(?project).
 
 %%% Get the distance of the closest house for each project.
 closest_house(?project, #min(?distance)) :- distance(?project, ?distance).

@@ -31,6 +31,6 @@ rightSmaller(?right) :-
     ?countRight < ?countLeft.
 
 predToKeep(?right) :- rightSmaller(?right).
-predToKeep(?left) :- inv(?left,?right), ~rightSmaller(?right).
+predToKeep(?left) :- inv(?left,?right), not rightSmaller(?right).
 
 @output predToKeep.

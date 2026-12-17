@@ -71,7 +71,7 @@ synConj(?L1,?C1,?C2), auxClass(?L1) :-
 	nonfirst(?L1), next(?L1,?L2), last(?L2), in(?L1,?C1), in(?L2,?C2) .
 
 %%% The other classes are "main classes" that are not normalised
-nf:isMainClass(?X) :- class(?X), ~auxClass(?X) .
+nf:isMainClass(?X) :- class(?X), not auxClass(?X) .
 
 
 %% Normalise auxiliary nested class expressions
