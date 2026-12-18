@@ -1,4 +1,4 @@
-X,Y,fid,osm_id,name,barrier,highway,ref,address,is_in,place,man_made,other_tags
+X,Y,fid,osm_id,name,barrier,highway,ref,address,is_in,place,man_made,tags
 13.7844543,50.9016537,"62","31144849","Hausdorf, Ziegeleigut",,,,,,,,"""bus""=>""yes"",""public_transport""=>""stop_position"""
 13.7457832,50.908273,"73","36293001","Hirschbach, Hermsdorfer Straße",,,,,,,,"""bus""=>""yes"",""public_transport""=>""stop_position"""
 13.7498927,50.9056778,"74","36295892",Hirschbach,,,,,,,,"""traffic_sign""=>""city_limit"""

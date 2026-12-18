@@ -10,9 +10,6 @@
 
 %% Define relevant constants
 
-% Workaround that allows us to use boolean functions to filter tables
-TRUE("true"^^<http://www.w3.org/2001/XMLSchema#boolean>).
-
 % The constant Pi
 PI(3.14159).
 
@@ -30,7 +27,8 @@ CIRC_EARTH(40075000.0).
 % as well as the "tag" column for distiguishing residential buildings.
 @import locations from csv { 
     resource: "data/locations.csv", 
-    format: (double, double, skip, skip, skip, skip, skip, skip, skip, skip, skip, skip, string)
+    columns: ("X", "Y", "tags"),
+    format: (number, number, string)
 }.
 
 %% Define planned wind turbines
@@ -59,7 +57,7 @@ project_species("Wind Turbine C", "Mauersegler").
 %% Check whether all regulations are satisfied
 
 % We are only interested in locations that are tagged with an address
-coordinates(?longitude, ?latitude) :- locations(?longitude, ?latitude, ?tag), TRUE(CONTAINS(?tag, "addr")).
+coordinates(?longitude, ?latitude) :- locations(?longitude, ?latitude, ?tag), CONTAINS(?tag, "addr").
 
 % Convert geographic coordinates into coordinates in meters.
 % This is needed for computing the distances in meters.
