@@ -10,24 +10,24 @@ wikidata("x", "a", "z").
 wikidata("y", "b", "x").
 wikidata("z", "b", "x").
 
-inversePropEntities(?s,?o) :- wikidata(?s,wdt:P1696,?o), COMPARE(STR(?s), STR(?o)) = -1.
+inversePropEntities(?s,?o) :- wikidata(?s, wdt:P1696,?o), COMPARE(STR(?s), STR(?o)) = -1.
 inv(?p1, ?p2) :- inversePropEntities(?e1, ?e2), wikidata(?e1, wikibase:directClaim, ?p1), wikidata(?e2, wikibase:directClaim, ?p2).
 pred(?s) :- inv(?s,_).
 pred(?o) :- inv(_,?o).
 
-objCountPerPredAndSource(?p,?s,#count(?o)) :- 
-    pred(?p), wikidata(?s,?p,?o).
-totalSubjCountPerPred(?p,#count(?s)) :- 
+objCountPerPredAndSource(?p, ?s,#count(?o)) :- 
+    pred(?p), wikidata(?s, ?p, ?o).
+totalSubjCountPerPred(?p, #count(?s)) :- 
     objCountPerPredAndSource(?p,?s,_).
 
 avgObjCountPerPredicate(?p,DOUBLE(#sum(?count per ?s)) / ?totalSubj) :- 
-    objCountPerPredAndSource(?p,?s,?count), 
-    totalSubjCountPerPred(?p,?totalSubj).
+    objCountPerPredAndSource(?p, ?s, ?count), 
+    totalSubjCountPerPred(?p, ?totalSubj).
 
 rightSmaller(?right) :- 
-    inv(?left,?right),
-    avgObjCountPerPredicate(?left,?countLeft),
-    avgObjCountPerPredicate(?right,?countRight),
+    inv(?left, ?right),
+    avgObjCountPerPredicate(?left, ?countLeft),
+    avgObjCountPerPredicate(?right, ?countRight),
     ?countRight < ?countLeft.
 
 predToKeep(?right) :- rightSmaller(?right).

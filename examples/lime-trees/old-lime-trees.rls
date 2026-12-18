@@ -32,10 +32,11 @@
 % the Dresden Open Data Portal https://opendata.dresden.de/. The format
 % reads the species as text, and the age and height as whole numbers:
 @import tree from csv{format: (any, string, int, int), resource: "dresden-trees-ages-heights.csv"} . 
+
 % wdTriple(subject, property, value) gives access to every triple of
 % Wikidata, through query-next.wikidata.org, the next version of
-% Wikidata's query service. Nemo asks only for the triples that the
-% rules look for:
+% Wikidata's query service. 
+% Nemo asks only for the triples that the rules look for:
 @import wdTriple from sparql{ endpoint: wdqs:sparql } .
 
 % Start from the genus given in the parameter:
@@ -47,10 +48,10 @@ speciesOfInterest(?childTaxon) :- speciesOfInterest(?parentTaxon), wdTriple(?chi
 % The names of these species: their labels in "mul", the language for
 % labels that hold in every language. For a plant species, this is its
 % scientific name, as the CSV file has it. STR drops the language tag:
-namedSpeciesOfInterest(?species,STR(?speciesLabel)) :- speciesOfInterest(?species), wdTriple(?species, rdfs:label, ?speciesLabel), LANG(?speciesLabel) = "mul" .
+namedSpeciesOfInterest(?species, STR(?speciesLabel)) :- speciesOfInterest(?species), wdTriple(?species, rdfs:label, ?speciesLabel), LANG(?speciesLabel) = "mul" .
 
 % The old trees of these species: match each tree of the CSV file with
 % the species names, and keep the trees that are at least $minAge old:
-oldTreeOfInterest(?speciesLabel,?age,?location) :- tree(?location,?speciesLabel,?age,?heightInMeters), ?age >= $minAge, namedSpeciesOfInterest(?species,?speciesLabel) .
+oldTreeOfInterest(?speciesLabel, ?age, ?location) :- tree(?location, ?speciesLabel, ?age, ?heightInMeters), ?age >= $minAge, namedSpeciesOfInterest(?species, ?speciesLabel) .
 
-@export oldTreeOfInterest to tsv{ resource: "", format: (string,int,any)} .
+@output oldTreeOfInterest.

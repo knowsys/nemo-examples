@@ -2,7 +2,6 @@
 %! https://github.com/wdimmy/MeTeoR/blob/main/experiments/AAAI2022/programs/w.txt
 %! (diamondminus in head should really be a boxminus according to original example; seems to be a typo in the meteor repo)
 
-
 %% Weather Station in Ohio with some Temperature Data
 
 LocatedInState("StationA","Ohio",0.0,1000.0).
@@ -55,10 +54,4 @@ HeavyWindAffectedState(?State, MAX(?StartWind, ?StartIn), MIN(?EndWind, ?EndIn))
         ?StartWind < ?EndIn,
         ?StartIn < ?EndWind.
 
-@export TempAbove41DiamondMinus1 to tsv{resource: "TempAbove41DiamondMinus1.tsv"}.
-@export TempConstantOver24AtLeastFor1 to tsv{resource: "TempConstantOver24AtLeastFor1.tsv"}.
-@export ExcessiveHeat to tsv{resource: "ExcessiveHeat.tsv"}.
-@export HeatAffectedState to tsv{resource: "HeatAffectedState.tsv"}.
-@export HeavyWind to tsv{resource: "HeavyWind.tsv"}.
-@export HeavyWindAffectedState to tsv{resource: "HeavyWindAffectedState.tsv"}.
-
+@output TempAbove41DiamondMinus1, TempConstantOver24AtLeastFor1, ExcessiveHeat, HeatAffectedState, HeavyWind, HeavyWindAffectedState.

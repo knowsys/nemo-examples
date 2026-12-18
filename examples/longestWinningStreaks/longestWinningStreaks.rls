@@ -35,8 +35,8 @@
 
 % wdTriple(subject, property, value) gives access to every triple of
 % Wikidata, through query-next.wikidata.org, the next version of
-% Wikidata's query service. Nemo asks only for the triples that the
-% rules look for:
+% Wikidata's query service. 
+% Nemo asks only for the triples that the rules look for:
 @import wdTriple from sparql{ endpoint: wdqs:sparql } .
 
 % Which events belong to the series?
@@ -83,5 +83,4 @@ longestStreakLength(#max(?length)) :- streakLength(_, ?length) .
 recordStreak(f"{?winnerLabel} had a record-length winning streak of length {?length} that started by winning the event {?startLabel}") :-
   longestStreakLength(?length), streaksByLength(?length, _, ?winnerLabel, _, ?startLabel).
 
-@export recordStreak to csv{ resource: "", format: (string) } . % show these messages directly on console
-@export streaksByLength to csv{} .
+@output recordStreak, streaksByLength.

@@ -24,10 +24,8 @@
 @prefix p: <http://www.wikidata.org/prop/> .
 @prefix wikibase: <http://wikiba.se/ontology#> .
 
-% The SPARQL service for Wikidata: query-next.wikidata.org, the next
-% version of Wikidata's query service, which answers faster than the
-% current one. To use another, put a % before the first line and
-% remove the % before another:
+% The SPARQL service for Wikidata: 
+% We use query-next.wikidata.org which answers faster than the current one.
 @parameter $sparqlService = <https://query-next.wikidata.org/sparql> .
 % @parameter $sparqlService = <https://query.wikidata.org/sparql> . % the current service
 % @parameter $sparqlService = <https://qlever.dev/api/wikidata> . % QLever's copy of Wikidata
@@ -78,9 +76,4 @@ emptyMaxLabels(?class, ?classLabel, ?class1, ?class1Label, ?class2, ?class2Label
 emptyOnCycleLabels(?class, ?classLabel, ?class1, ?class1Label, ?class2, ?class2Label) :-
   emptyOnCycle(?class, ?class1, ?class2), classLabel(?class,?classLabel), classLabel(?class1,?class1Label), classLabel(?class2,?class2Label).
 
-% The predicates to export (remove a % to export more):
-@export emptyMaxLabels to csv{} .
-@export emptyOnCycleLabels to csv{} .
-@export subclassDirectProperty to csv{} .
-% @export disjointClasses to csv{} .
-% @export empty to csv{} .
+@output emptyMaxLabels, emptyOnCycleLabels, subclassDirectProperty.

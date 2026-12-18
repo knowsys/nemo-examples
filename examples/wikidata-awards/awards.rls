@@ -18,4 +18,3 @@ awards(?award, ?awardLabel) :-
 awardsByLanguage(LANG(?label), STR(?label), ?award) :- awards(?award, ?label) .
 
 @output awardsByLanguage .
-@export awardsByLanguage to csv{} .

@@ -21,23 +21,21 @@
 
 % The year to look at (the CSV file has data up to 2023):
 @parameter $yearOfInterest = 2023 .
-% The SPARQL service for Wikidata: query-next.wikidata.org, the next
-% version of Wikidata's query service, which answers faster than the
-% current one. To use another, put a % before the first line and
-% remove the % before another:
+
+% The SPARQL service for Wikidata: 
+% We use query-next.wikidata.org which answers faster than the current one.
 @parameter $sparqlService = <https://query-next.wikidata.org/sparql> .
 % @parameter $sparqlService = <https://query.wikidata.org/sparql> . % the current service
 % @parameter $sparqlService = <https://qlever.dev/api/wikidata> . % QLever's copy of Wikidata
 
-% cmData(year, organisation, type of organisation, LEI, Mt CO2
-% equivalent): the Carbon Majors data. The LEI (legal entity
-% identifier) is not given for all companies.
+% cmData(year, organisation, type of organisation, LEI, Mt CO2 equivalent): the Carbon Majors data. 
+% The LEI (legal entity identifier) is not given for all companies.
 @import cmData from csv{
-  resource: <https://raw.githubusercontent.com/knowsys/nemo-examples/main/examples/carbon-emissions/emissions_low_granularity.csv>,
-  % resource: <https://carbonmajors.org/evoke/391/get_cm_file?type=Basic&file=emissions_low_granularity.csv>, %% < original source, may fail in browser due to site config
+  resource: <https://carbonmajors.org/evoke/391/get_cm_file?type=Basic&file=emissions_low_granularity.csv>,
   ignore_headers: true, % skip the first line, which names the columns
   format: (int,string,string,string,double)
 } .
+
 % wdLegalEntityId(item, LEI): the LEI (P1278) of each Wikidata item that
 % has one.
 @import wdLegalEntityId from sparql{ 
@@ -45,12 +43,14 @@
   query: """PREFIX wdt: <http://www.wikidata.org/prop/direct/>
     SELECT ?qid ?lei WHERE { ?qid wdt:P1278 ?lei . }"""
 } .
+
 % wdCountry(item, country): the country (P17) of a Wikidata item.
 @import wdCountry from sparql{
   endpoint: $sparqlService,
   query: """PREFIX wdt: <http://www.wikidata.org/prop/direct/>
     SELECT ?qid ?countryId WHERE { ?qid wdt:P17 ?countryId }"""
 } .
+
 % wdBusiness(item, label): the labels of the businesses in Wikidata
 % that have not been dissolved. A label is a text with a language tag,
 % as in "label"@en.
@@ -66,6 +66,7 @@
       FILTER NOT EXISTS { ?qid wdt:P576 [] } # dissolved date
     }"""
 } .
+
 % wdLabel(item, label): the label that an item has in every language
 % ("mul"), or else its English label. Wikidata's label service gives
 % the label of a given item, so unlike wdBusiness, this import cannot
@@ -82,53 +83,52 @@
 } .
 
 % 1. Find the organisations on Wikidata by their LEI:
-orgIdFromLEI(?org,?id) :- cmData(_,?org,_,?lei,_), ?lei!="", wdLegalEntityId(?id, ?lei) .
+orgIdFromLEI(?org, ?id) :- cmData(_, ?org,_, ?lei,_), ?lei != "", wdLegalEntityId(?id, ?lei) .
 
 % 2. Find the other organisations by their English name. A name that
 %    matches more than one Wikidata item is ambiguous and is not used:
-   businessId(?org,?id) :- cmData(_,?org,_,?lei,_), not orgIdFromLEI(?org,_),
-                           wdBusiness(?id, STRLANG(?org,"en")) .
-    ambiguousName(?org) :- businessId(?org,?id1), businessId(?org,?id2), ?id1!=?id2 .
-orgIdFromName(?org,?id) :- businessId(?org,?id), not ambiguousName(?org) .
+   businessId(?org, ?id) :- cmData(_, ?org,_, ?lei,_), not orgIdFromLEI(?org,_),
+                            wdBusiness(?id, STRLANG(?org,"en")) .
+     ambiguousName(?org) :- businessId(?org, ?id1), businessId(?org, ?id2), ?id1 != ?id2 .
+orgIdFromName(?org, ?id) :- businessId(?org, ?id), not ambiguousName(?org) .
 
 % 3. The country of every organisation found on Wikidata:
-orgId(?org,?qid) :- orgIdFromLEI(?org,?qid) .
-orgId(?org,?qid) :- orgIdFromName(?org,?qid) .
-orgCountry(?org,?countryId) :- orgId(?org,?qid), wdCountry(?qid,?countryId) .
+orgId(?org, ?qid) :- orgIdFromLEI(?org, ?qid) .
+orgId(?org, ?qid) :- orgIdFromName(?org, ?qid) .
+orgCountry(?org, ?countryId) :- orgId(?org, ?qid), wdCountry(?qid, ?countryId) .
 
 % 4. Add up the emissions per country, and those of the organisations
 %    without a country under "MISSING COUNTRY". "per ?org" adds the
 %    emissions of each organisation once, even if two organisations
 %    emit the same amount:
 countryEmissionsPerYear(#sum(?Mtco2eq per ?org),STR(?countryLabel)) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), orgCountry(?org,?countryId), wdLabel(?countryId,?countryLabel) . 
-countryEmissionsPerYear(#sum(?Mtco2eq per ?org),"MISSING COUNTRY") :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), not orgCountry(?org,_) . 
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), orgCountry(?org, ?countryId), wdLabel(?countryId, ?countryLabel) . 
+countryEmissionsPerYear(#sum(?Mtco2eq per ?org), "MISSING COUNTRY") :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), not orgCountry(?org,_) . 
 
 % 5. Lists of the organisations by how they were matched, to see where
 %    the matching failed or only partly worked. REGEX checks that a
 %    value has the form of an LEI: 18 digits or capital letters, then
 %    2 digits.
-matchedOrgsWithLEI(?Mtco2eq,?org,?lei,?type,STR(?countryLabel),?qid) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), orgIdFromLEI(?org,?qid),
-    orgCountry(?org,?countryId), wdLabel(?countryId,?countryLabel) .
-matchedOrgsWithUnmatchingLEI(?Mtco2eq,?org,?lei,?type,STR(?countryLabel),?qid) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), orgIdFromName(?org,?qid),
+matchedOrgsWithLEI(?Mtco2eq, ?org, ?lei, ?type, STR(?countryLabel), ?qid) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), orgIdFromLEI(?org, ?qid),
+    orgCountry(?org, ?countryId), wdLabel(?countryId, ?countryLabel) .
+matchedOrgsWithUnmatchingLEI(?Mtco2eq, ?org, ?lei, ?type, STR(?countryLabel), ?qid) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), orgIdFromName(?org, ?qid),
     REGEX(?lei,"[0-9A-Z]{18}[0-9]{2}"),
-    orgCountry(?org,?countryId), wdLabel(?countryId,?countryLabel) .
-matchedOrgsWithoutLEI(?Mtco2eq,?org,?lei,?type,STR(?countryLabel),?qid) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), orgIdFromName(?org,?qid),
-    not matchedOrgsWithUnmatchingLEI(?Mtco2eq,?org,?lei,?type,_,_),
-    orgCountry(?org,?countryId), wdLabel(?countryId,?countryLabel) .
-missingCountryOrgs(?Mtco2eq,?org,?lei,?type,?qid) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), orgId(?org,?qid), not orgCountry(?org,_) .
-unmatchedOrgsWithLEI(?Mtco2eq,?org,?lei,?type) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), not orgId(?org,_),
+    orgCountry(?org, ?countryId), wdLabel(?countryId, ?countryLabel) .
+matchedOrgsWithoutLEI(?Mtco2eq, ?org, ?lei, ?type, STR(?countryLabel), ?qid) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), orgIdFromName(?org, ?qid),
+    not matchedOrgsWithUnmatchingLEI(?Mtco2eq, ?org, ?lei, ?type,_,_),
+    orgCountry(?org, ?countryId), wdLabel(?countryId, ?countryLabel) .
+missingCountryOrgs(?Mtco2eq, ?org, ?lei, ?type, ?qid) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), orgId(?org, ?qid), not orgCountry(?org,_) .
+unmatchedOrgsWithLEI(?Mtco2eq, ?org, ?lei, ?type) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), not orgId(?org,_),
     REGEX(?lei,"[0-9A-Z]{18}[0-9]{2}") . 
-unmatchedOrgsWithoutLEI(?Mtco2eq,?org,?lei,?type) :-
-    cmData($yearOfInterest,?org,?type,?lei,?Mtco2eq), not orgId(?org,_),
-    not unmatchedOrgsWithLEI(?Mtco2eq,?org,?lei,?type) .
-
+unmatchedOrgsWithoutLEI(?Mtco2eq, ?org, ?lei, ?type) :-
+    cmData($yearOfInterest, ?org, ?type, ?lei, ?Mtco2eq), not orgId(?org,_),
+    not unmatchedOrgsWithLEI(?Mtco2eq, ?org, ?lei, ?type) .
 
 @output countryEmissionsPerYear .
 @output matchedOrgsWithLEI .

@@ -21,7 +21,6 @@
 
 @import TRIPLE from rdf { resource: "galen-el.nt.gz" } .
 
-
 %% Mark classes
 
 ClassObject(owl:someValuesFrom) .
@@ -107,11 +106,4 @@ directSubProp(?R,?S) :- TRIPLE(?R,rdfs:subPropertyOf,?S) .
 nf:subProp(?P,?P) :- nf:exists(?C,?P,?D), nf:isSubClass(?C) . 
 nf:subProp(?R,?T) :- nf:subProp(?R,?S), directSubProp(?S,?T) .
 
-@export nf:isMainClass to csv{format: (any,), compression: "gzip", resource: "isMainClass.csv.gz"} .
-@export nf:isSubClass to csv{format: (any,), compression: "gzip", resource: "isSubClass.csv.gz"} .
-@export nf:conj to csv{format: (any, any, any), compression: "gzip", resource: "conj.csv.gz"} .
-@export nf:exists to csv{format: (any, any, any), compression: "gzip", resource: "exists.csv.gz"} .
-@export nf:subClassOf to csv{format: (any, any), compression: "gzip", resource: "subClassOf.csv.gz"} .
-@export nf:subPropChain to csv{format: (any, any, any), compression: "gzip", resource: "subPropChain.csv.gz"} .
-@export nf:subProp to csv{format: (any, any), compression: "gzip", resource: "subProp.csv.gz"} .
-
+@output nf:isMainClass, nf:isSubClass, nf:conj, nf:exists, nf:subClassOf, nf:subPropChain, nf:subProp. 

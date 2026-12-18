@@ -46,7 +46,7 @@ inf:init(?C) :- inf:ex(?E, ?R, ?C) .
 inf:subClassOf(?C, ?C) :- inf:init(?C) .
 
 % R_\top: Every class is a sub class of owl:Thing
-inf:subClassOf(?C, "<http://www.w3.org/2002/07/owl#Thing>") :- nf:isMainClass(?C) .
+inf:subClassOf(?C, owl:Thing) :- inf:init(?C) .
 
 % R_\sqcap^-: 
 %   If ?C is contained in the intersection of ?D1 and ?D1,
@@ -90,8 +90,8 @@ inf:ex(?E, ?S, ?D) :-
 inf:subClassOf(?C,?E) :- inf:subClassOf(?C,?D), nf:subClassOf(?D,?E) .
 
 % R_\bot: If every ?E has an R-relation to a ?C but ?C is empty, then ?E is also empty
-inf:subClassOf(?E, "<http://www.w3.org/2002/07/owl#Nothing>") :-
-    inf:ex(?E,?R,?C), inf:subClassOf(?C,"<http://www.w3.org/2002/07/owl#Nothing>") .
+inf:subClassOf(?E, owl:Nothing) :-
+    inf:ex(?E,?R,?C), inf:subClassOf(?C, owl:Nothing) .
 
 % Extract final results for main classes
 mainSubClassOf(?A,?B) :-

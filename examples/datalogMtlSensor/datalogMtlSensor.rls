@@ -16,7 +16,6 @@
 % Entailment check
 % Alert@25
 
-
 %% Translated facts
 
 HighTemperature("sensor1", 0.0, 27.5).
@@ -70,6 +69,4 @@ Alert(?SensorA, MAX(?StartA, ?StartB), MIN(?EndA, ?EndB)), Alert(?SensorB, MAX(?
     ?StartA <= ?EndB,
     ?StartB <= ?EndA.
 
-@export Overheat to tsv{resource: "Overheat.tsv"}.
-@export Alert to tsv{resource: "Alert.tsv"}.
-
+@output Overheat, Alert.
