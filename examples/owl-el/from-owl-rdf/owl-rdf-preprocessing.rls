@@ -19,8 +19,7 @@
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix genid: <https://rulewerk.semantic-web.org/.well-known/genid/> .
 
-@import TRIPLE :- rdf { resource = "galen-el.nt.gz" } .
-
+@import TRIPLE from rdf { resource: "galen-el.nt.gz" } .
 
 %% Mark classes
 
@@ -36,7 +35,7 @@ class(?X) :- TRIPLE(?X, ?P, ?O), ClassSubject(?P) .
 
 %% Distinguish auxiliary class expressions from primary classes
 
-%%% Mark auxiliary existential role restrictions
+% Mark auxiliary existential role restrictions
 synEx(?Y,?P,?X), auxClass(?X) :- TRIPLE(?X, owl:someValuesFrom, ?Y), TRIPLE(?X, owl:onProperty, ?P) .
 
 
@@ -63,13 +62,13 @@ synConj(?L1,?C1,?L2), auxClass(?L1) :-
 synConj(?L1,?C1,?C2), auxClass(?L1) :-
 	nonfirst(?L1), next(?L1,?L2), last(?L2), in(?L1,?C1), in(?L2,?C2) .
 
-%%% The other classes are "main classes" that are not normalised
-nf:isMainClass(?X) :- class(?X), ~auxClass(?X) .
+% The other classes are "main classes" that are not normalised
+nf:isMainClass(?X) :- class(?X), not auxClass(?X) .
 
 
 %% Normalise auxiliary nested class expressions
 
-%%% keep main classes unchanged
+% keep main classes unchanged
 repOf(?X,?X) :- nf:isMainClass(?X) . 
 synExRep(?X,?P,?Rep) :- synEx(?Y,?P,?X), repOf(?Y,?Rep) .
 nf:exists(!New,?P,?Rep) :- synExRep(?X,?P,?Rep) .
@@ -80,25 +79,25 @@ nf:conj(!New,?R1,?R2) :- synConj(?X,?C1,?C2), repOf(?C1,?R1), repOf(?C2,?R2) .
 repOf(?X,?N) :- synConj(?X,?C1,?C2), repOf(?C1,?R1), repOf(?C2,?R2), nf:conj(?N,?R1,?R2) .
 
 
-%%% Extract old-style property chains
+% Extract old-style property chains
 nf:subPropChain(?S,?T,?R), nf:subProp(?R,?R) :-
 	TRIPLE(?L,rdfs:subPropertyOf,?R), TRIPLE(?L,owl:propertyChain,?L1),
 	in(?L1,?S), next(?L1,?L2), in(?L2,?T) .
 
-%%% Initialise subsumption axioms
+% Initialise subsumption axioms
 prepareSco(?X,?Y) :- TRIPLE(?X, rdfs:subClassOf, ?Y) .
 prepareSco(?X,?Y), prepareSco(?Y,?X) :- TRIPLE(?X, owl:equivalentClass, ?Y) .
 nf:subClassOf(?RX,?RY), nf:isSubClass(?RX) :- prepareSco(?X,?Y), repOf(?X,?RX), repOf(?Y,?RY) .
 
-%%% Initialise disjointness
+% Initialise disjointness
 nf:subClassOf(!C,owl:Nothing), nf:conj(!C,?X,?Y), nf:isSubClass(!C), nf:isSubClass(?X), nf:isSubClass(?Y)
 	:- TRIPLE(?X,owl:disjointWith,?Y) .
 
-%%% Mark classes in subclass position recursively
+% Mark classes in subclass position recursively
 nf:isSubClass(?D) :- nf:exists(?C, ?P, ?D), nf:isSubClass(?C) .
 nf:isSubClass(?C1), nf:isSubClass(?C2) :- nf:conj(?X, ?C1, ?C2), nf:isSubClass(?X) .
 
-%%% Precompute role hierarchy
+% Precompute role hierarchy
 directSubProp(?R,?S) :- TRIPLE(?R,rdfs:subPropertyOf,?S) .
 
 
@@ -107,11 +106,4 @@ directSubProp(?R,?S) :- TRIPLE(?R,rdfs:subPropertyOf,?S) .
 nf:subProp(?P,?P) :- nf:exists(?C,?P,?D), nf:isSubClass(?C) . 
 nf:subProp(?R,?T) :- nf:subProp(?R,?S), directSubProp(?S,?T) .
 
-@export nf:isMainClass :- csv{format=(any,), compression="gzip", resource="isMainClass.csv.gz"} .
-@export nf:isSubClass :- csv{format=(any,), compression="gzip", resource="isSubClass.csv.gz"} .
-@export nf:conj :- csv{format=(any, any, any), compression="gzip", resource="conj.csv.gz"} .
-@export nf:exists :- csv{format=(any, any, any), compression="gzip", resource="exists.csv.gz"} .
-@export nf:subClassOf :- csv{format=(any, any), compression="gzip", resource="subClassOf.csv.gz"} .
-@export nf:subPropChain :- csv{format=(any, any, any), compression="gzip", resource="subPropChain.csv.gz"} .
-@export nf:subProp :- csv{format=(any, any), compression="gzip", resource="subProp.csv.gz"} .
-
+@output nf:isMainClass, nf:isSubClass, nf:conj, nf:exists, nf:subClassOf, nf:subPropChain, nf:subProp. 

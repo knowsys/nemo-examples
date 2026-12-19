@@ -1,7 +1,7 @@
-@import hospital :- csv { resource = "data/10k/hospital.csv.gz" } .
-@import medprescription :- csv { resource = "data/10k/medprescription.csv.gz" } .
-@import physician :- csv { resource = "data/10k/physician.csv.gz" } .
-@import treatment :- csv { resource = "data/10k/treatment.csv.gz" } .
+@import hospital from csv { resource: "data/10k/hospital.csv.gz" } .
+@import medprescription from csv { resource: "data/10k/medprescription.csv.gz" } .
+@import physician from csv { resource: "data/10k/physician.csv.gz" } .
+@import treatment from csv { resource: "data/10k/treatment.csv.gz" } .
 
 prescription(?id, ?patient, ?npi, !C1) :- treatment(?id, ?patient, ?hospital, ?npi, ?conf1), physician(?npi, ?name, ?spec, ?conf2) .
 doctor(?npi, ?doctor, ?spec, !H, !C2) :- medprescription(?id, ?patient, ?npi, ?doctor, ?spec, ?conf) .

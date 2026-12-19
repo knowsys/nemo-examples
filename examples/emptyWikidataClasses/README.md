@@ -1,16 +1,18 @@
 # Empty classes in Wikidata
 
-This example looks for Wikidata classes that cannot have instances if
-we want to respect the stated disjointness of some classes. Disjointness
-means that two classes must not have common instances and is stated in
-disjoint-union statements (P2738). A class that is subclass to two disjoint
-classes must be empty.
+Wikidata sorts things into classes, and a class can be a subclass of
+another. Some statements ("disjoint union of", P2738) say that certain
+classes have no member in common. A class that is a subclass of two
+such classes cannot have any members: it is empty, which points to a
+mistake in Wikidata. This example looks for empty classes among the
+classes that these statements name.
 
 The example shows:
-- how to import Wikidata content from SPARQL,
-- how to find all subproperties of a property, with their direct (wdt:) IRIs,
-- how to find maximal classes in a class hierarchy (while being prepared for cycles in that hierarchy).
+- how to import Wikidata content with SPARQL,
+- how to find all properties that are special cases of a property
+  (its subproperties), with the wdt: IRIs that statements use,
+- how to find the topmost empty classes, even if a class is a subclass
+  of itself through other classes (a cycle).
 
-Note: There might not (currently) be any cycles in the class hierarchy, but
-it is still good practice to consider this case in code that is meant to detect
-modelling errors.
+Wikidata may have no such cycles now, but a program that looks for
+modelling mistakes should be ready for them.

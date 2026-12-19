@@ -1,5 +1,8 @@
-@import input :- rdf { resource = $input } .
+@parameter $input .
+@parameter $output .
+
+@import input from rdf { resource: $input } .
 
 output(?s, ?p, ?o) :- input(?s, ?p, ?o) .
 
-@export output :- rdf { resource = $output } .
+@export output to rdf { resource: $output } .
